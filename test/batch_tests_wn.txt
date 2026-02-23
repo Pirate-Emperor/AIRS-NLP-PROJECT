@@ -1,0 +1,40 @@
+# Batch-tests for WordNet
+
+# Baseline VSM (Weight 0 = No Expansion)
+
+-mode command -expand_weight 0.0 -top_synsets 1 -dataset cranfield/ -out_folder output/
+
+# decreasing weight with synsets=1
+
+-mode command -expand_weight 0.05 -top_synsets 1 -dataset cranfield/ -out_folder output/
+-mode command -expand_weight 0.10 -top_synsets 1 -dataset cranfield/ -out_folder output/
+-mode command -expand_weight 0.15 -top_synsets 1 -dataset cranfield/ -out_folder output/
+-mode command -expand_weight 0.20 -top_synsets 1 -dataset cranfield/ -out_folder output/
+-mode command -expand_weight 0.25 -top_synsets 1 -dataset cranfield/ -out_folder output/
+-mode command -expand_weight 0.30 -top_synsets 1 -dataset cranfield/ -out_folder output/
+-mode command -expand_weight 0.40 -top_synsets 1 -dataset cranfield/ -out_folder output/
+-mode command -expand_weight 0.50 -top_synsets 1 -dataset cranfield/ -out_folder output/
+-mode command -expand_weight 1.00 -top_synsets 1 -dataset cranfield/ -out_folder output/
+
+# synonyms from up to 3 and 5 different dictionary meanings
+
+-mode command -expand_weight 0.10 -top_synsets 3 -dataset cranfield/ -out_folder output/
+-mode command -expand_weight 0.20 -top_synsets 3 -dataset cranfield/ -out_folder output/
+-mode command -expand_weight 0.50 -top_synsets 3 -dataset cranfield/ -out_folder output/
+-mode command -expand_weight 1.00 -top_synsets 3 -dataset cranfield/ -out_folder output/
+-mode command -expand_weight 0.20 -top_synsets 5 -dataset cranfield/ -out_folder output/
+
+# Levenshtein Spellcheck
+
+-mode command -expand_weight 0.10 -top_synsets 1 -spellcheck -dataset cranfield/ -out_folder output/
+-mode command -expand_weight 0.15 -top_synsets 1 -spellcheck -dataset cranfield/ -out_folder output/
+-mode command -expand_weight 0.20 -top_synsets 1 -spellcheck -dataset cranfield/ -out_folder output/
+
+# Autocomplete
+-mode autocomplete -word "pitch" -top_synsets 3
+-mode autocomplete -word "wing" -top_synsets 2
+-mode autocomplete -word "velocity" -top_synsets 1
+-mode autocomplete -word "drag" -top_synsets 3
+-mode autocomplete -word "lift" -top_synsets 3
+-mode autocomplete -word "flow" -top_synsets 2
+

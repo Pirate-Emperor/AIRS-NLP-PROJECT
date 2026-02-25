@@ -1,0 +1,45 @@
+# Batch-tests for Word Embeddings
+# Word2Vec 
+
+-mode command -embed_type word2vec -vector_size 50 -dataset cranfield/ -out_folder output/
+-mode command -embed_type word2vec -vector_size 100 -dataset cranfield/ -out_folder output/
+-mode command -embed_type word2vec -vector_size 200 -dataset cranfield/ -out_folder output/
+-mode command -embed_type word2vec -vector_size 300 -dataset cranfield/ -out_folder output/
+-mode command -embed_type word2vec -vector_size 500 -dataset cranfield/ -out_folder output/
+-mode command -embed_type word2vec -vector_size 300 -spellcheck -dataset cranfield/ -out_folder output/
+
+# FastText 
+
+-mode command -embed_type fasttext -vector_size 50 -dataset cranfield/ -out_folder output/
+-mode command -embed_type fasttext -vector_size 100 -dataset cranfield/ -out_folder output/
+-mode command -embed_type fasttext -vector_size 200 -dataset cranfield/ -out_folder output/
+-mode command -embed_type fasttext -vector_size 300 -dataset cranfield/ -out_folder output/
+-mode command -embed_type fasttext -vector_size 500 -dataset cranfield/ -out_folder output/
+
+# GloVe (Common-Crawl High-Billion Token Models loading from .zip or .txt)
+
+-mode command -embed_type glove -glove_path "local_cache/glove.42B.300d.zip" -dataset cranfield/ -out_folder output/
+-mode command -embed_type glove -glove_path "local_cache/glove.840B.300d.zip" -dataset cranfield/ -out_folder output/
+
+# GloVe (pretrained on wiki-gigaword corpus)
+
+-mode command -embed_type glove -vector_size 50 -dataset cranfield/ -out_folder output/
+-mode command -embed_type glove -vector_size 100 -dataset cranfield/ -out_folder output/
+-mode command -embed_type glove -vector_size 200 -dataset cranfield/ -out_folder output/
+-mode command -embed_type glove -vector_size 300 -dataset cranfield/ -out_folder output/
+
+# BERT-Hybrid (BM25 Retrieve Top-K -> BERT Re-rank)
+
+#-mode command -embed_type bert -top_k 10 -dataset cranfield/ -out_folder output/
+#-mode command -embed_type bert -top_k 20 -dataset cranfield/ -out_folder output/
+#-mode command -embed_type bert -top_k 50 -dataset cranfield/ -out_folder output/
+#-mode command -embed_type bert -top_k 100 -dataset cranfield/ -out_folder output/
+#-mode command -embed_type bert -top_k 200 -dataset cranfield/ -out_folder output/
+
+# query Auto-Completion
+
+-mode autocomplete -embed_type word2vec -vector_size 300 -prefix "aero" -dataset cranfield/
+-mode autocomplete -embed_type fasttext -vector_size 300 -prefix "aero" -dataset cranfield/
+-mode autocomplete -embed_type glove -vector_size 100 -prefix "aero" -dataset cranfield/
+-mode autocomplete -embed_type bert -prefix "aero" -dataset cranfield/
+

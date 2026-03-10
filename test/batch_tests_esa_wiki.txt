@@ -1,0 +1,19 @@
+# Batch-tests for ESA-wiki
+
+# different Wikipedia Knowledge Base Sizes
+
+-mode command -wiki_path wiki_kb/ -wiki_limit 1000 -dataset cranfield/ -out_folder output/
+-mode command -wiki_path wiki_kb/ -wiki_limit 5000 -dataset cranfield/ -out_folder output/
+-mode command -wiki_path wiki_kb/ -wiki_limit 10000 -dataset cranfield/ -out_folder output/
+-mode command -wiki_path wiki_kb/ -wiki_limit 80000 -dataset cranfield/ -out_folder output/
+
+# Levenshtein Spellcheck
+
+-mode command -wiki_path wiki_kb/ -wiki_limit 5000 -spellcheck -dataset cranfield/ -out_folder output/
+
+# Auto-Completion tests
+
+-mode autocomplete -prefix "mach" -wiki_path wiki_kb/ -wiki_limit 5000
+-mode autocomplete -prefix "aero" -wiki_path wiki_kb/ -wiki_limit 5000
+-mode autocomplete -prefix "flow" -wiki_path wiki_kb/ -wiki_limit 5000
+

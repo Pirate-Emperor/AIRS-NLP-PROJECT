@@ -1,0 +1,11 @@
+# Batch-tests for ESA
+
+-mode command -n_concepts 100 -seed 42 -dataset cranfield/ -out_folder output/
+-mode command -n_concepts 100 -spellcheck -seed 42 -dataset cranfield/ -out_folder output/
+-mode command -n_concepts 300 -seed 42 -dataset cranfield/ -out_folder output/
+-mode command -n_concepts 300 -spellcheck -seed 42 -dataset cranfield/ -out_folder output/
+-mode command -n_concepts 500 -seed 42 -dataset cranfield/ -out_folder output/
+-mode command -n_concepts 500 -spellcheck -seed 42 -dataset cranfield/ -out_folder output/
+-mode command -n_concepts 1000 -seed 42 -dataset cranfield/ -out_folder output/
+-mode command -n_concepts 1000 -spellcheck -seed 42 -dataset cranfield/ -out_folder output/
+

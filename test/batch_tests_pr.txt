@@ -1,0 +1,33 @@
+# Batch-tests for PageRank
+# baseline VSM Reference (PR Weight = 0.0, ignores graph completely)
+
+-mode command -pr_weight 0.00 -damping 0.85 -knn 10 -dataset cranfield/ -out_folder output/
+
+# testing GLOBAL PageRank Weight Sweep (Graph Density K=10, Damping 0.85)
+
+-mode command -pr_weight 0.05 -damping 0.85 -knn 10 -dataset cranfield/ -out_folder output/
+-mode command -pr_weight 0.10 -damping 0.85 -knn 10 -dataset cranfield/ -out_folder output/
+-mode command -pr_weight 0.20 -damping 0.85 -knn 10 -dataset cranfield/ -out_folder output/
+-mode command -pr_weight 0.40 -damping 0.85 -knn 10 -dataset cranfield/ -out_folder output/
+-mode command -pr_weight 0.80 -damping 0.85 -knn 10 -dataset cranfield/ -out_folder output/
+
+# testing PERSONALIZED PageRank (PPR) Sweep
+
+-mode command -use_ppr -pr_weight 0.05 -damping 0.85 -knn 10 -dataset cranfield/ -out_folder output/
+-mode command -use_ppr -pr_weight 0.10 -damping 0.85 -knn 10 -dataset cranfield/ -out_folder output/
+-mode command -use_ppr -pr_weight 0.20 -damping 0.85 -knn 10 -dataset cranfield/ -out_folder output/
+-mode command -use_ppr -pr_weight 0.40 -damping 0.85 -knn 10 -dataset cranfield/ -out_folder output/
+-mode command -use_ppr -pr_weight 0.80 -damping 0.85 -knn 10 -dataset cranfield/ -out_folder output/
+
+# testing Graph Density (k-NN Sweep on Personalized PageRank)
+
+-mode command -use_ppr -pr_weight 0.10 -damping 0.85 -knn 5 -dataset cranfield/ -out_folder output/
+-mode command -use_ppr -pr_weight 0.10 -damping 0.85 -knn 20 -dataset cranfield/ -out_folder output/
+-mode command -use_ppr -pr_weight 0.10 -damping 0.85 -knn 50 -dataset cranfield/ -out_folder output/
+-mode command -use_ppr -pr_weight 0.10 -damping 0.85 -knn 100 -dataset cranfield/ -out_folder output/
+
+# visualizing the graph-statistics
+
+-mode graph_demo -knn 10 -damping 0.85 -dataset cranfield/
+-mode graph_demo -knn 50 -damping 0.85 -dataset cranfield/
+

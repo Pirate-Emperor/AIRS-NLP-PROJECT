@@ -1,0 +1,14 @@
+
+# GloVe (Common-Crawl High-Billion Token Models loading from .zip or .txt)
+
+-mode command -embed_type glove -glove_path "local_cache/glove.42B.300d.zip" -dataset cranfield/ -out_folder output/
+-mode command -embed_type glove -glove_path "local_cache/glove.840B.300d.zip" -dataset cranfield/ -out_folder output/
+
+# GloVe (pretrained on wiki-gigaword corpus)
+
+-mode command -embed_type glove -vector_size 50 -dataset cranfield/ -out_folder output/
+-mode command -embed_type glove -vector_size 100 -dataset cranfield/ -out_folder output/
+-mode command -embed_type glove -vector_size 200 -dataset cranfield/ -out_folder output/
+-mode command -embed_type glove -vector_size 300 -dataset cranfield/ -out_folder output/
+
+

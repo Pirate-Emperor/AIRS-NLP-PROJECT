@@ -1,0 +1,11 @@
+# Batch-tests for LSA
+
+-mode command -n_components 310 -dataset cranfield/ -out_folder output/
+-mode command -n_components 320 -dataset cranfield/ -out_folder output/
+-mode command -n_components 330 -dataset cranfield/ -out_folder output/
+-mode command -n_components 340 -dataset cranfield/ -out_folder output/
+-mode command -n_components 350 -dataset cranfield/ -out_folder output/
+-mode command -n_components 360 -dataset cranfield/ -out_folder output/
+-mode command -n_components 370 -dataset cranfield/ -out_folder output/
+-mode command -n_components 380 -dataset cranfield/ -out_folder output/
+

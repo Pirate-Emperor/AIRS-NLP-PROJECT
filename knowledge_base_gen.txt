@@ -1,0 +1,22 @@
+[SUCCESS] KB Generated in 45.65 seconds.
+  - Vocabulary Size: 81069
+  - Concept Count: 5000
+  - Matrix Sparsity: 1.2859%
+[SUCCESS] KB Generated in 627.63 seconds.
+  - Vocabulary Size: 358825
+  - Concept Count: 80000
+  - Matrix Sparsity: 0.1986%
+[SUCCESS] KB Generated in 10.78 seconds.
+  - Vocabulary Size: 29166
+  - Concept Count: 1000
+  - Matrix Sparsity: 3.4476%
+[SUCCESS] KB Generated in 101.22 seconds.
+  - Vocabulary Size: 133286
+  - Concept Count: 10000
+  - Matrix Sparsity: 0.8227%
+
+Note that contribution is divided into 3 major components
+* Gathering of data/papers/ideas  
+* Basic implementation of the approaches
+* Test-intensive implementation (with improvements)
+

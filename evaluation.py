@@ -5,3 +5,7 @@ import math
 
 class Evaluation():
 
+	def __init__(self):
+		self._qrels_cache = None
+		self._printed_globals = False
+

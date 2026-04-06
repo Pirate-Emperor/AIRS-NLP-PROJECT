@@ -11,3 +11,5 @@ START_TIME = time.time()
 import matplotlib
 matplotlib.use('Agg')
 
+class InformationRetrieval():
+

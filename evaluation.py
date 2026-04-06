@@ -29,3 +29,15 @@ class Evaluation():
 		Computation of precision of the Information Retrieval System
 		at a given value of k for a single query
 
+		Parameters
+		----------
+		arg1 : list
+			A list of integers denoting the IDs of documents in
+			their predicted order of relevance to a query
+		arg2 : int
+			The ID of the query in question
+		arg3 : list
+			The list of IDs of documents relevant to the query (ground truth)
+		arg4 : int
+			The k value
+

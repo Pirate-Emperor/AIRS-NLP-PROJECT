@@ -13,3 +13,10 @@ matplotlib.use('Agg')
 
 class InformationRetrieval():
 
+	def __init__(self):
+		self.index = None
+		self.idf = None
+		self.docIDs = None
+		self.doc_lengths = None
+		self.doc_term_freqs = None
+

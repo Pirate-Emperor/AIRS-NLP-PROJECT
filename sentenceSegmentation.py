@@ -8,3 +8,10 @@ from nltk.tokenize import sent_tokenize
 
 class SentenceSegmentation():
 
+	def __init__(self):
+		# Load spaCy model
+		try:
+			self.nlp = spacy.load("en_core_web_sm")
+		except OSError:
+			self.nlp = None
+

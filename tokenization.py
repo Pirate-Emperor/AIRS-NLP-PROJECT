@@ -15,3 +15,7 @@ class Tokenization():
 		except OSError:
 			self.nlp = None
 
+	def naive(self, text):
+		"""
+		Tokenization using a Naive Approach
+

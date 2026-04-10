@@ -10,3 +10,7 @@ class InflectionReduction:
 		self.porter_stemmer = PorterStemmer()
 		self.wordnet_lemmatizer = WordNetLemmatizer()
 
+	def porterStemmer(self, text):
+		"""
+		Inflection Reduction using Porter Stemmer
+

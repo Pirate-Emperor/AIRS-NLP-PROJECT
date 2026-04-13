@@ -47,3 +47,5 @@ class Evaluation():
 			The precision value as a number between 0 and 1
 		"""
 
+		precision = -1
+

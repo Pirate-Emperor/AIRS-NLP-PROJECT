@@ -41,3 +41,9 @@ class Evaluation():
 		arg4 : int
 			The k value
 
+		Returns
+		-------
+		float
+			The precision value as a number between 0 and 1
+		"""
+

@@ -20,3 +20,8 @@ class InformationRetrieval():
 		self.doc_lengths = None
 		self.doc_term_freqs = None
 
+	def buildIndex(self, docs, docIDs):
+		"""
+		Builds the document index in terms of the document
+		IDs and stores it in the 'index' class variable
+

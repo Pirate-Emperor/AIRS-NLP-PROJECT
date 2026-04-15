@@ -49,3 +49,9 @@ class Evaluation():
 
 		precision = -1
 
+		true_set = set(str(x) for x in true_doc_IDs)
+		if len(true_set) == 0 or k == 0: return 0.0
+		top_k = [str(x) for x in query_doc_IDs_ordered[:k]]
+		relevant_retrieved = sum(1 for doc_id in top_k if doc_id in true_set)
+		precision = float(relevant_retrieved) / float(k)
+

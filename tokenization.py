@@ -30,3 +30,11 @@ class Tokenization():
 			A list of lists where each sub-list is a sequence of tokens
 		"""
 
+		tokenizedText = []
+		for sentence in text:
+			# Simplistic top-down approach: Split text based on whitespace
+			tokens = sentence.split()
+			tokenizedText.append(tokens)
+
+		return tokenizedText
+

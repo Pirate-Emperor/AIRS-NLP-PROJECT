@@ -15,3 +15,7 @@ class SentenceSegmentation():
 		except OSError:
 			self.nlp = None
 
+	def naive(self, text):
+		"""
+		Sentence Segmentation using a Naive Approach
+

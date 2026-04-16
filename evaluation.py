@@ -55,3 +55,5 @@ class Evaluation():
 		relevant_retrieved = sum(1 for doc_id in top_k if doc_id in true_set)
 		precision = float(relevant_retrieved) / float(k)
 
+		return precision
+

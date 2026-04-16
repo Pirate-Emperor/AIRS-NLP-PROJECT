@@ -38,3 +38,7 @@ class Tokenization():
 
 		return tokenizedText
 
+	def pennTreeBank(self, text):
+		"""
+		Tokenization using the Penn Tree Bank Tokenizer
+

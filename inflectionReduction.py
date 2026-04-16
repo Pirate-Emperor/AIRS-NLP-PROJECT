@@ -14,3 +14,9 @@ class InflectionReduction:
 		"""
 		Inflection Reduction using Porter Stemmer
 
+		Parameters
+		----------
+		arg1 : list
+			A list of lists where each sub-list is a sequence of tokens
+			representing a sentence
+

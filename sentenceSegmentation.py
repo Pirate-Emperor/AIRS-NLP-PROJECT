@@ -24,3 +24,13 @@ class SentenceSegmentation():
 		arg1 : str
 			A string (a bunch of sentences)
 
+		Returns
+		-------
+		list
+			A list of strings where each string is a single sentence
+		"""
+		
+		# Simplistic rule-based approach: Split text at ., ?, or ! followed by one or more spaces
+		sentences = re.split(r'(?<=[.!?])\s+', text)
+		segmentedText = [s.strip() for s in sentences if s.strip()]
+

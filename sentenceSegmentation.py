@@ -34,3 +34,5 @@ class SentenceSegmentation():
 		sentences = re.split(r'(?<=[.!?])\s+', text)
 		segmentedText = [s.strip() for s in sentences if s.strip()]
 
+		return segmentedText
+

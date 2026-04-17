@@ -42,3 +42,8 @@ class Tokenization():
 		"""
 		Tokenization using the Penn Tree Bank Tokenizer
 
+		Parameters
+		----------
+		arg1 : list
+			A list of strings where each string is a single sentence
+

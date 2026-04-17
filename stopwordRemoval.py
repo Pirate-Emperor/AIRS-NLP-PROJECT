@@ -26,3 +26,9 @@ class StopwordRemoval():
 		"""
 		Stopword removal using NLTK corpus
 
+		Parameters
+		----------
+		arg1 : list
+			A list of lists where each sub-list is a sequence of tokens
+			representing a sentence
+

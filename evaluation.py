@@ -57,3 +57,11 @@ class Evaluation():
 
 		return precision
 
+
+	def meanPrecision(self, doc_IDs_ordered, query_ids, qrels, k):
+		"""
+		Computation of precision of the Information Retrieval System
+		at a given value of k, averaged over all the queries
+		"""
+		meanPrecision = -1
+

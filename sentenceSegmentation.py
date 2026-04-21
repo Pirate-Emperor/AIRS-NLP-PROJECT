@@ -36,3 +36,8 @@ class SentenceSegmentation():
 
 		return segmentedText
 
+
+	def punkt(self, text):
+		"""
+		Sentence Segmentation using the Punkt Tokenizer
+

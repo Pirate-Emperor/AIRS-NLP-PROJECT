@@ -89,3 +89,5 @@ class Evaluation():
 		relevant_retrieved = sum(1 for doc_id in top_k if doc_id in true_set)
 		recall = float(relevant_retrieved) / float(len(true_set))
 
+		return recall
+

@@ -25,3 +25,20 @@ class InformationRetrieval():
 		Builds the document index in terms of the document
 		IDs and stores it in the 'index' class variable
 
+		Parameters
+		----------
+		arg1 : list
+			A list of lists of lists where each sub-list is
+			a document and each sub-sub-list is a sentence of the document
+		arg2 : list
+			A list of integers denoting IDs of the documents
+		Returns
+		-------
+		None
+		"""
+		self.docIDs = docIDs
+		self.index = {}
+		self.idf = {}
+		self.doc_lengths = {}
+		self.doc_term_freqs = {}
+

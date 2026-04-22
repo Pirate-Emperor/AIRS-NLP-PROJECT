@@ -76,3 +76,16 @@ class Evaluation():
 		meanPrecision = float(total_prec) / valid_queries if valid_queries > 0 else 0.0
 		return meanPrecision
 
+	
+	def queryRecall(self, query_doc_IDs_ordered, query_id, true_doc_IDs, k):
+		"""
+		Computation of recall of the Information Retrieval System
+		at a given value of k for a single query
+		"""
+		recall = -1
+		true_set = set(str(x) for x in true_doc_IDs)
+		if len(true_set) == 0: return 0.0
+		top_k = [str(x) for x in query_doc_IDs_ordered[:k]]
+		relevant_retrieved = sum(1 for doc_id in top_k if doc_id in true_set)
+		recall = float(relevant_retrieved) / float(len(true_set))
+

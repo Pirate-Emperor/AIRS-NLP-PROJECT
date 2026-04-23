@@ -99,3 +99,15 @@ class Evaluation():
 		"""
 		meanRecall = -1
 
+		qrels_dict = self._get_qrels_dict(qrels)
+		total_rec = 0.0
+		valid_queries = 0
+		for i, qid in enumerate(query_ids):
+			true_docs = qrels_dict.get(str(qid), set())
+			if len(true_docs) > 0:
+				total_rec += self.queryRecall(doc_IDs_ordered[i], qid, true_docs, k)
+				valid_queries += 1
+		meanRecall = float(total_rec) / valid_queries if valid_queries > 0 else 0.0
+		
+		return meanRecall
+

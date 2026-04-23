@@ -42,3 +42,33 @@ class InformationRetrieval():
 		self.doc_lengths = {}
 		self.doc_term_freqs = {}
 
+		N = len(docs)
+		df = {}
+		
+		# to calculate term frequency (tf) for each document
+		for idx, doc in enumerate(docs):
+			docID = docIDs[idx]
+			term_freqs = {}
+			for sentence in doc:
+				for token in sentence: term_freqs[token] = term_freqs.get(token, 0) + 1
+			
+			self.doc_term_freqs[docID] = term_freqs
+			for term in term_freqs: df[term] = df.get(term, 0) + 1 # document frequency
+				
+		for term, count in df.items():
+			self.idf[term] = math.log10(float(N) / float(count)) # inverse document frequency (idf)
+			
+		for docID, term_freqs in self.doc_term_freqs.items():
+			length_sq = 0.0
+			for term, count in term_freqs.items():
+				tfidf = float(count) * self.idf[term] # to calculate tf-idf
+				length_sq += tfidf * tfidf # to find lengths for Cosine Similarity normalization
+			self.doc_lengths[docID] = math.sqrt(length_sq)
+			
+		# This is for storing the index dictionary
+		self.index = {
+			"idf": self.idf,
+			"doc_term_freqs": self.doc_term_freqs,
+			"doc_lengths": self.doc_lengths
+		}
+

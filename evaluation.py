@@ -91,3 +91,11 @@ class Evaluation():
 
 		return recall
 
+
+	def meanRecall(self, doc_IDs_ordered, query_ids, qrels, k):
+		"""
+		Computation of recall of the Information Retrieval System
+		at a given value of k, averaged over all the queries
+		"""
+		meanRecall = -1
+

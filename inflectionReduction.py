@@ -27,3 +27,7 @@ class InflectionReduction:
 			stemmed tokens representing a sentence
 		"""
 
+		reducedText = []
+		for sentence in text:
+			reducedText.append([self.porter_stemmer.stem(word) for word in sentence])
+

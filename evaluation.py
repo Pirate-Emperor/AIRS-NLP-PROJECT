@@ -111,3 +111,11 @@ class Evaluation():
 		
 		return meanRecall
 
+
+	def queryFscore(self, query_doc_IDs_ordered, query_id, true_doc_IDs, k):
+		"""
+		Computation of fscore of the Information Retrieval System
+		at a given value of k for a single query
+		"""
+		fscore = -1
+

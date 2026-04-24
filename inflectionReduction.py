@@ -31,3 +31,5 @@ class InflectionReduction:
 		for sentence in text:
 			reducedText.append([self.porter_stemmer.stem(word) for word in sentence])
 
+		return reducedText
+

@@ -53,3 +53,8 @@ class Tokenization():
 			A list of lists where each sub-list is a sequence of tokens
 		"""
 
+		tokenizedText = []
+		for sentence in text:
+			tokens = self.treebank_tokenizer.tokenize(sentence)
+			tokenizedText.append(tokens)
+

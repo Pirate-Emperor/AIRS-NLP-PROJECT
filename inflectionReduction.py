@@ -33,3 +33,13 @@ class InflectionReduction:
 
 		return reducedText
 
+	def wordnetLemmatizer(self, text):
+		"""
+		Inflection Reduction using WordNet Lemmatizer
+
+		Parameters
+		----------
+		arg1 : list
+			A list of lists where each sub-list is a sequence of tokens
+			representing a sentence
+

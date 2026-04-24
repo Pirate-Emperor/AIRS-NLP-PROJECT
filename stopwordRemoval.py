@@ -39,3 +39,7 @@ class StopwordRemoval():
 			representing a sentence with stopwords removed
 		"""
 
+		stopwordRemovedText = []
+		for sentence in text: stopwordRemovedText.append([word for word in sentence if word.lower() not in self.stop_words]) # Remove words that are found in the NLTK english stopword list
+		return stopwordRemovedText
+

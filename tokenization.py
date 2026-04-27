@@ -60,3 +60,7 @@ class Tokenization():
 
 		return tokenizedText
 
+	def spacyTokenizer(self, text):
+		"""
+		Tokenization using spaCy
+

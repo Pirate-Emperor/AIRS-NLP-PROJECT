@@ -54,3 +54,5 @@ class InflectionReduction:
 		for sentence in text:
 			reducedText.append([self.wordnet_lemmatizer.lemmatize(word) for word in sentence])
 
+		return reducedText
+

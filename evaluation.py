@@ -145,3 +145,10 @@ class Evaluation():
 		return meanFscore
 	
 
+	def queryNDCG(self, query_doc_IDs_ordered, query_id, true_doc_IDs, k):
+		"""
+		Computation of nDCG of the Information Retrieval System
+		at given value of k for a single query
+		"""
+		nDCG = -1
+

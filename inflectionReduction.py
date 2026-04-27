@@ -50,3 +50,7 @@ class InflectionReduction:
 			lemmatized tokens representing a sentence
 		"""
 
+		reducedText = []
+		for sentence in text:
+			reducedText.append([self.wordnet_lemmatizer.lemmatize(word) for word in sentence])
+

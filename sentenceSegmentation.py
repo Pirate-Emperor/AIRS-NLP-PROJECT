@@ -41,3 +41,8 @@ class SentenceSegmentation():
 		"""
 		Sentence Segmentation using the Punkt Tokenizer
 
+		Parameters
+		----------
+		arg1 : str
+			A string (a bunch of sentences)
+

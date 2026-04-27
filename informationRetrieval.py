@@ -87,3 +87,7 @@ class InformationRetrieval():
 			with open(os.path.join(out_dir, "tf_idf_vectors.json"), "w") as f: json.dump(tf_idf_representation, f, indent=4)
 		except Exception as e: print(e)
 
+	def rank(self, queries):
+		"""
+		Rank the documents according to relevance for each query
+

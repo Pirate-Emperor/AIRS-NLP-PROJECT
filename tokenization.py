@@ -58,3 +58,5 @@ class Tokenization():
 			tokens = self.treebank_tokenizer.tokenize(sentence)
 			tokenizedText.append(tokens)
 
+		return tokenizedText
+

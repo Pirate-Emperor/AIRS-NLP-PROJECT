@@ -72,3 +72,18 @@ class InformationRetrieval():
 			"doc_lengths": self.doc_lengths
 		}
 
+		# saving TF-IDF representation in a json file
+		try:
+			out_dir = "output"
+			if not os.path.exists(out_dir): os.makedirs(out_dir)
+			
+			tf_idf_representation = {}
+			for docID, term_freqs in self.doc_term_freqs.items():
+				doc_tfidf = {}
+				for term, count in term_freqs.items():
+					doc_tfidf[term] = round(float(count) * self.idf[term], 4)
+				tf_idf_representation[docID] = doc_tfidf
+			
+			with open(os.path.join(out_dir, "tf_idf_vectors.json"), "w") as f: json.dump(tf_idf_representation, f, indent=4)
+		except Exception as e: print(e)
+

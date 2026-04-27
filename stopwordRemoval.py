@@ -43,3 +43,21 @@ class StopwordRemoval():
 		for sentence in text: stopwordRemovedText.append([word for word in sentence if word.lower() not in self.stop_words]) # Remove words that are found in the NLTK english stopword list
 		return stopwordRemovedText
 
+	def buildCustomStopwords(self, corpus, threshold=0.75, print_analysis=False, log_file_path="stopword_report.txt"):
+		"""
+		Analyzes the entire corpus to build a custom stopword list based on Document Frequency. Stores the resulting stopwords in the class variable `self.custom_stopwords`. 
+		It should only be called once (otherwise will use more compuation power than required)
+		Parameters
+		----------
+		corpus : list
+			A list of documents. Each document is a list of sentences, and each sentence is a list of tokens.
+		threshold : float, optional
+			The frequency threshold (0.75 means 75%). Defaults to 0.75.
+		print_analysis : bool, optional
+			If True, prints a summarized comparison report to the screen and logs the detailed word lists to a .txt file. Defaults to False.
+		log_file_path : str, optional
+			The file path where the detailed stopword analysis report will be saved.
+		"""
+		df = defaultdict(int)
+		num_docs = len(corpus)
+

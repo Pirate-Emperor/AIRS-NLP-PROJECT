@@ -119,3 +119,10 @@ class Evaluation():
 		"""
 		fscore = -1
 
+		P = self.queryPrecision(query_doc_IDs_ordered, query_id, true_doc_IDs, k)
+		R = self.queryRecall(query_doc_IDs_ordered, query_id, true_doc_IDs, k)
+		beta = 0.5
+		if P == 0 and R == 0: return 0.0
+		fscore = ((1 + beta**2) * P * R) / ((beta**2 * P) + R)
+		return fscore
+

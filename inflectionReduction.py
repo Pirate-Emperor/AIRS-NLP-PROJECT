@@ -43,3 +43,10 @@ class InflectionReduction:
 			A list of lists where each sub-list is a sequence of tokens
 			representing a sentence
 
+		Returns
+		-------
+		list
+			A list of lists where each sub-list is a sequence of
+			lemmatized tokens representing a sentence
+		"""
+

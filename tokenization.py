@@ -64,3 +64,8 @@ class Tokenization():
 		"""
 		Tokenization using spaCy
 
+		Parameters
+		----------
+		arg1 : list
+			A list of strings where each string is a single sentence
+

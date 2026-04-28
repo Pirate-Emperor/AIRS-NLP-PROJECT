@@ -56,3 +56,8 @@ class SentenceSegmentation():
 
 		return segmentedText
 
+
+	def spacySegmenter(self, text):
+		"""
+		Sentence Segmentation using spaCy
+

@@ -107,3 +107,48 @@ class InformationRetrieval():
 
 		doc_IDs_ordered = []
 
+		for query in queries:
+			query_term_freqs = {}
+			for sentence in query:
+				for token in sentence: query_term_freqs[token] = query_term_freqs.get(token, 0) + 1 # tf for query
+					
+			# to find tf-idf (and its length) for query
+			query_length_sq = 0.0
+			query_tfidf = {}
+			for term, count in query_term_freqs.items():
+				if term in self.idf:
+					w = float(count) * self.idf[term]
+					query_tfidf[term] = w
+					query_length_sq += w * w
+			query_length = math.sqrt(query_length_sq)
+			
+			scores = []
+			
+			# to find cosine similarity between query and each doc
+			if query_length > 0:
+				for docID in self.docIDs:
+					score = 0.0
+					doc_tf = self.doc_term_freqs[docID]
+					
+					# this is a slight optimization - only iterate over terms present in the query
+					for term, qw in query_tfidf.items():
+						if term in doc_tf:
+							dw = float(doc_tf[term]) * self.idf[term]
+							score += qw * dw
+					
+					if self.doc_lengths[docID] > 0:
+						score /= (query_length * self.doc_lengths[docID]) # normalized cosine sim
+					scores.append((score, docID))
+			else:
+				for docID in self.docIDs: scores.append((0.0, docID))
+			scores.sort(key=lambda x: x[0], reverse=True)
+			doc_IDs_ordered.append([docID for score, docID in scores])
+		
+		global START_TIME
+		if START_TIME is not None:
+			elapsed = time.time() - START_TIME
+			print("\n" + "="*70)
+			print(f"TOTAL SYSTEM RUN TIME (Init + Preprocess + Index + Rank): {elapsed:.4f} seconds")
+			print("="*70 + "\n")
+			START_TIME = None
+

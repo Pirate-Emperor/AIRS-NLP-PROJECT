@@ -54,3 +54,5 @@ class SentenceSegmentation():
 
 		segmentedText = sent_tokenize(text)
 
+		return segmentedText
+

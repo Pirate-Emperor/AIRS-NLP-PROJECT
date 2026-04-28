@@ -168,3 +168,11 @@ class Evaluation():
 		nDCG = dcg / idcg if idcg > 0 else 0.0
 		return nDCG
 
+
+	def meanNDCG(self, doc_IDs_ordered, query_ids, qrels, k):
+		"""
+		Computation of nDCG of the Information Retrieval System
+		at a given value of k, averaged over all the queries
+		"""
+		meanNDCG = -1
+

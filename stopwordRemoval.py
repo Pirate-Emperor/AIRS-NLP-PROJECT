@@ -61,3 +61,18 @@ class StopwordRemoval():
 		df = defaultdict(int)
 		num_docs = len(corpus)
 
+		# To calculate Document Frequency (DF) for every unique term in the corpus
+		for doc in corpus:
+			unique_words_in_doc = set()
+			for sentence in doc: # document is a list of sentences
+				for word in sentence:
+					unique_words_in_doc.add(word.lower())
+			
+			# inc DF for each unique word found in this doc
+			for word in unique_words_in_doc:
+				df[word] += 1
+		cutoff_count = num_docs * threshold # cutoff threshold based on the corpus size
+
+		# words exceeding the threshold forms the custom stopword list
+		self.custom_stopwords = set(word for word, count in df.items() if count > cutoff_count)
+

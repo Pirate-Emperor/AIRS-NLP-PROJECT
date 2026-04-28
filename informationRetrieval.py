@@ -105,3 +105,5 @@ class InformationRetrieval():
 			of documents in their predicted order of relevance to the ith query
 		"""
 
+		doc_IDs_ordered = []
+

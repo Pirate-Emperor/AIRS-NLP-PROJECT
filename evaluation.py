@@ -152,3 +152,19 @@ class Evaluation():
 		"""
 		nDCG = -1
 
+		true_set = set(str(x) for x in true_doc_IDs)
+		if len(true_set) == 0: return 0.0
+		top_k = [str(x) for x in query_doc_IDs_ordered[:k]]
+		
+		dcg = 0.0
+		for i, doc_id in enumerate(top_k):
+			if doc_id in true_set:
+				# log2(rank + 1) where rank is (i + 1), so log2(i + 2)
+				dcg += 1.0 / (math.log(i + 2) / math.log(2))
+				
+		idcg = 0.0
+		max_rel = min(k, len(true_set))
+		for i in range(max_rel): idcg += 1.0 / (math.log(i + 2) / math.log(2))
+		nDCG = dcg / idcg if idcg > 0 else 0.0
+		return nDCG
+

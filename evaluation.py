@@ -187,3 +187,12 @@ class Evaluation():
 		meanNDCG = float(total_ndcg) / valid_queries if valid_queries > 0 else 0.0
 		return meanNDCG
 
+
+	def queryAveragePrecision(self, query_doc_IDs_ordered, query_id, true_doc_IDs, k):
+		"""
+		Computation of average precision of the Information Retrieval System
+		at a given value of k for a single query (the average of precision@i
+		values for i such that the ith document is truly relevant)
+		"""
+		avgPrecision = -1
+

@@ -152,3 +152,5 @@ class InformationRetrieval():
 			print("="*70 + "\n")
 			START_TIME = None
 
+		return doc_IDs_ordered
+

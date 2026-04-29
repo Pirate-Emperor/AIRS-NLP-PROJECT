@@ -76,3 +76,28 @@ class StopwordRemoval():
 		# words exceeding the threshold forms the custom stopword list
 		self.custom_stopwords = set(word for word, count in df.items() if count > cutoff_count)
 
+		# To compare with NLTK if requested and log the report (in a separate .txt file than the one after stopword removal)
+		if print_analysis:
+			overlap = self.custom_stopwords.intersection(self.stop_words)
+			custom_only = self.custom_stopwords - self.stop_words
+			nltk_only = self.stop_words - self.custom_stopwords
+			
+			# use for printing/logging
+			print(f"Total Custom Stopwords Identified : {len(self.custom_stopwords)}")
+			print(f"Total NLTK Stopwords              : {len(self.stop_words)}")
+			print(f"Overlap between both lists        : {len(overlap)}")
+			print(f"Words in Custom List but NOT in NLTK ({len(custom_only)}):")
+			print(f"Words in NLTK but NOT in Custom List ({len(nltk_only)}):")
+			print(f"(Detailed word lists logged to: {log_file_path})")
+
+			# logging
+			if log_file_path:
+				with open(log_file_path, 'w', encoding='utf-8') as f:
+					f.write(f"Total Custom Stopwords Identified : {len(self.custom_stopwords)}\n")
+					f.write(f"Total NLTK Stopwords              : {len(self.stop_words)}\n")
+					f.write(f"Overlap between both lists        : {len(overlap)}\n")
+					f.write(f"Words in Custom List but NOT in NLTK ({len(custom_only)}):\n")
+					f.write(str(sorted(list(custom_only))) + "\n")
+					f.write(f"Words in NLTK but NOT in Custom List ({len(nltk_only)}):\n")
+					f.write(str(sorted(list(nltk_only))) + "\n")
+

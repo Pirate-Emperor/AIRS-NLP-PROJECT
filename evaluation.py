@@ -176,3 +176,14 @@ class Evaluation():
 		"""
 		meanNDCG = -1
 
+		qrels_dict = self._get_qrels_dict(qrels)
+		total_ndcg = 0.0
+		valid_queries = 0
+		for i, qid in enumerate(query_ids):
+			true_docs = qrels_dict.get(str(qid), set())
+			if len(true_docs) > 0:
+				total_ndcg += self.queryNDCG(doc_IDs_ordered[i], qid, true_docs, k)
+				valid_queries += 1
+		meanNDCG = float(total_ndcg) / valid_queries if valid_queries > 0 else 0.0
+		return meanNDCG
+

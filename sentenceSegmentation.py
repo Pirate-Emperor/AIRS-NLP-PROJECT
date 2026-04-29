@@ -61,3 +61,8 @@ class SentenceSegmentation():
 		"""
 		Sentence Segmentation using spaCy
 
+		Parameters
+		----------
+		arg1 : str
+			A string (a bunch of sentences)
+

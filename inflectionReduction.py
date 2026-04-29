@@ -56,3 +56,17 @@ class InflectionReduction:
 
 		return reducedText
 
+	def reduce(self, text, type="lemmatizer"): # type is for selecting which mode (lemmatization or stemming) of inflection reduction
+		"""
+		Wrapper function for inflection reduction.
+		Students may choose which method to call
+		or extend this function to support both options.
+		"""
+
+		
+		if type=="lemmatizer": reducedText = self.wordnetLemmatizer(text)
+		elif type=="stemmer": reducedText = self.porterStemmer(text)
+		else:
+			# Using WordNet Lemmatizer as the default approach for better semantic preservation
+			reducedText = self.wordnetLemmatizer(text)
+

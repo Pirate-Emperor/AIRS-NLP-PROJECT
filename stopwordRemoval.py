@@ -105,3 +105,8 @@ class StopwordRemoval():
 		"""
 		Stopword removal using the proposed approach (Document Frequency Thresholding)
 
+		Parameters
+		----------
+		text : list
+			A list of lists representing a single document (sentences -> tokens).
+

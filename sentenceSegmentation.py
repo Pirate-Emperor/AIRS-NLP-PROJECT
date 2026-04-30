@@ -66,3 +66,14 @@ class SentenceSegmentation():
 		arg1 : str
 			A string (a bunch of sentences)
 
+		Returns
+		-------
+		list
+			A list of strings where each string is a single sentence
+		"""
+		
+		segmentedText = []
+		if self.nlp:
+			doc = self.nlp(text)
+			segmentedText = [sent.text.strip() for sent in doc.sents if sent.text.strip()]
+

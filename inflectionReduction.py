@@ -70,3 +70,5 @@ class InflectionReduction:
 			# Using WordNet Lemmatizer as the default approach for better semantic preservation
 			reducedText = self.wordnetLemmatizer(text)
 
+		return reducedText
+

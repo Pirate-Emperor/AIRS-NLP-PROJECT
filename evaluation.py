@@ -196,3 +196,16 @@ class Evaluation():
 		"""
 		avgPrecision = -1
 
+		true_set = set(str(x) for x in true_doc_IDs)
+		if len(true_set) == 0: return 0.0
+		top_k = [str(x) for x in query_doc_IDs_ordered[:k]]
+		
+		rel_count = 0
+		sum_prec = 0.0
+		for i, doc_id in enumerate(top_k):
+			if doc_id in true_set:
+				rel_count += 1
+				sum_prec += float(rel_count) / float(i + 1.0)		
+		avgPrecision = sum_prec / float(min(k, len(true_set)))
+		return avgPrecision
+

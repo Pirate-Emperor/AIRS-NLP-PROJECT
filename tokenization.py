@@ -75,3 +75,10 @@ class Tokenization():
 			A list of lists where each sub-list is a sequence of tokens
 		"""
 
+		tokenizedText = []
+		if self.nlp:
+			for sentence in text:
+				doc = self.nlp(sentence)
+				tokens = [token.text for token in doc]
+				tokenizedText.append(tokens)
+

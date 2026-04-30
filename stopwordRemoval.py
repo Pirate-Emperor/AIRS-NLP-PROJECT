@@ -101,3 +101,7 @@ class StopwordRemoval():
 					f.write(f"Words in NLTK but NOT in Custom List ({len(nltk_only)}):\n")
 					f.write(str(sorted(list(nltk_only))) + "\n")
 
+	def bottomUp(self, text):
+		"""
+		Stopword removal using the proposed approach (Document Frequency Thresholding)
+

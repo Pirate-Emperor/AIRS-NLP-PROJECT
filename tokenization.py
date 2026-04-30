@@ -82,3 +82,5 @@ class Tokenization():
 				tokens = [token.text for token in doc]
 				tokenizedText.append(tokens)
 
+		return tokenizedText
+

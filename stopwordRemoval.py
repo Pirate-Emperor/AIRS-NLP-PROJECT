@@ -118,3 +118,9 @@ class StopwordRemoval():
 		if not self.custom_stopwords:
 			print("Warning: Custom stopword list is empty.")
 
+		stopwordRemovedText = []
+		# This remove words that are found in the custom stopword list
+		for sentence in text:
+			stopwordRemovedText.append([word for word in sentence if word.lower() not in self.custom_stopwords])
+		return stopwordRemovedText
+

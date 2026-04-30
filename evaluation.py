@@ -228,3 +228,7 @@ class Evaluation():
 		meanAveragePrecision = float(total_ap) / valid_queries if valid_queries > 0 else 0.0
 		return meanAveragePrecision
 
+	def queryReciprocalRank(self, query_doc_IDs_ordered, query_id, true_doc_IDs, k):
+		"""
+		Computation of reciprocal rank for a single query
+

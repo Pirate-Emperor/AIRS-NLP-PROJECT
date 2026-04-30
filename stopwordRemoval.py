@@ -110,3 +110,11 @@ class StopwordRemoval():
 		text : list
 			A list of lists representing a single document (sentences -> tokens).
 
+		Returns
+		-------
+		list
+			The input document with the data-driven stopwords removed.
+		"""
+		if not self.custom_stopwords:
+			print("Warning: Custom stopword list is empty.")
+

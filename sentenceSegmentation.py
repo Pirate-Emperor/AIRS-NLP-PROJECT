@@ -77,3 +77,5 @@ class SentenceSegmentation():
 			doc = self.nlp(text)
 			segmentedText = [sent.text.strip() for sent in doc.sents if sent.text.strip()]
 
+		return segmentedText
+

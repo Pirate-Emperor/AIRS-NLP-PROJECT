@@ -209,3 +209,22 @@ class Evaluation():
 		avgPrecision = sum_prec / float(min(k, len(true_set)))
 		return avgPrecision
 
+
+	def meanAveragePrecision(self, doc_IDs_ordered, query_ids, q_rels, k):
+		"""
+		Computation of MAP of the Information Retrieval System
+		at given value of k, averaged over all the queries
+		"""
+		meanAveragePrecision = -1
+
+		qrels_dict = self._get_qrels_dict(q_rels)
+		total_ap = 0.0
+		valid_queries = 0
+		for i, qid in enumerate(query_ids):
+			true_docs = qrels_dict.get(str(qid), set())
+			if len(true_docs) > 0:
+				total_ap += self.queryAveragePrecision(doc_IDs_ordered[i], qid, true_docs, k)
+				valid_queries += 1
+		meanAveragePrecision = float(total_ap) / valid_queries if valid_queries > 0 else 0.0
+		return meanAveragePrecision
+

@@ -33,3 +33,17 @@ To ensure the automated evaluation scripts do not pause execution by attempting 
 **3. Running the LSA Pipeline:**
 We have implemented a robust execution pipeline for the Latent Semantic Analysis (LSA) approach that supports both single-run and batch-run modes.
 
+* **Command Mode (Single Run):**
+  Run a single configuration by specifying the number of SVD components (e.g., 150):
+  ```bash
+  python main_lsa.py -mode command -n_components 150 -dataset cranfield/ -out_folder output/
+  ```
+
+* **Batch Mode (Automated Hyperparameter Sweep):**
+  Run a sequence of tests defined in a batch configuration file:
+  ```bash
+  python main_lsa.py -mode batch -batch_file test/batch_tests_lsa.txt
+  ```
+
+* **Outputs:** Both modes will automatically print an ASCII table of results to the terminal and append the metrics to `output/lsa_metrics_log.txt` and `output/lsa_metrics_log.json`.
+

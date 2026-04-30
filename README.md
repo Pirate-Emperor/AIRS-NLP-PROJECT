@@ -12,3 +12,24 @@ This project explores the development and rigorous evaluation of a classical IR 
 
 Before running the evaluation pipelines, ensure your environment is configured correctly.
 
+**1. Install Required Libraries and NLP Models:**
+Execute the following commands to install the necessary Python packages and download the required NLTK/spaCy background models:
+
+```bash
+pip install nltk matplotlib spacy scikit-learn numpy scipy
+python -m nltk.downloader punkt_tab
+python -m nltk.downloader punkt
+python -m nltk.downloader stopwords
+python -m nltk.downloader wordnet
+python -m spacy download en_core_web_sm
+```
+
+**2. Set Matplotlib Environment Variable:**
+To ensure the automated evaluation scripts do not pause execution by attempting to open interactive GUI windows for plots (which can cause `_tkinter.TclError` in headless environments), enforce a non-interactive backend:
+
+* **Windows (PowerShell):** `$env:MPLBACKEND="Agg"`
+* **Linux/macOS:** `export MPLBACKEND="Agg"`
+
+**3. Running the LSA Pipeline:**
+We have implemented a robust execution pipeline for the Latent Semantic Analysis (LSA) approach that supports both single-run and batch-run modes.
+

@@ -139,3 +139,17 @@ To ensure rigorous methodology and reproducible research, all proposed approache
   * *Semantic Query Auto-Completion:* Introduces a real-time auto-completion engine that contrasts traditional frequency-based lexical prefix matching against ESA-driven semantic suggestions. Typing a prefix not only retrieves lexical matches but also retrieves terms sharing the highest conceptual cosine similarity in the knowledge base.
   * *Computational Efficiency:* Dense matrix projections across thousands of concepts are computationally expensive; to maintain fast ranking speeds, the pipeline heavily utilizes optimized sparse representations (`csr_matrix`) up until the final vector dot product.
 
+*(Additional approaches such as Word Embeddings and Graph-Based Ranking will be detailed here as they are integrated.)*
+
+
+## 5. Dataset Description
+
+Experimentation and evaluation are conducted on the **Cranfield Dataset**, a standard IR benchmark collection.
+
+* **Domain:** Aerodynamics and Aeronautical Engineering.
+* **Documents:** 1,400 scientific abstracts (`cran_docs.json`).
+* **Queries:** 225 standard test queries (`cran_queries.json`).
+* **Relevance Judgments:** Expert-annotated ground-truth mappings (`cran_qrels.json`) indicating which documents are relevant to which queries (on a scale of 1 to 4).
+
+## 6. Results & Comparative Study
+

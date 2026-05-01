@@ -232,3 +232,14 @@ class Evaluation():
 		"""
 		Computation of reciprocal rank for a single query
 
+		Parameters
+		----------
+		arg1 : list
+			Ranked list of document IDs
+		arg2 : int
+			Query ID
+		arg3 : list
+			List of relevant document IDs
+		arg4 : int
+			The k value
+

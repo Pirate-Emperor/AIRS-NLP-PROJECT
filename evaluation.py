@@ -243,3 +243,11 @@ class Evaluation():
 		arg4 : int
 			The k value
 
+		Returns
+		-------
+		float
+			Reciprocal rank value
+		"""
+
+		reciprocalRank = -1
+

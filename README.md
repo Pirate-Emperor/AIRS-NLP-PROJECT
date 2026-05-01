@@ -77,3 +77,8 @@ Before running the Wikipedia-ESA approach, generate the knowledge base artifacts
 python generate_wiki_kb.py -terms 10000 -concepts 2000 -out wiki_kb/
 ```
 
+* **Or, process a massive Wikipedia Dump (streams the first 5000 articles)**
+```bash
+python generate_wiki_kb.py -input enwiki-latest-pages-articles.xml.bz2 -limit 5000 -min_df 5 -out wiki_kb/
+```
+

@@ -68,3 +68,5 @@ We have implemented a highly optimized execution pipeline for the Explicit Seman
   python main_esa.py -mode autocomplete -prefix "aero" -n_concepts 300 -seed 42
   ```
 
+**5. Generating the External Knowledge Base (For Wiki-ESA):**
+

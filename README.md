@@ -56,3 +56,9 @@ We have implemented a highly optimized execution pipeline for the Explicit Seman
   python main_esa.py -mode command -n_concepts 300 -spellcheck -seed 42 -dataset cranfield/ -out_folder output/
   ```
 
+* **Batch Mode (Automated Hyperparameter Sweep):**
+  Run a sequence of tests defined in a batch configuration file:
+  ```bash
+  python main_esa.py -mode batch -batch_file test/batch_tests_esa.txt
+  ```
+

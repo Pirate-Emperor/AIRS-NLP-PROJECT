@@ -94,3 +94,10 @@ python main_esa_wiki.py -mode command -wiki_path wiki_kb/ -spellcheck -dataset c
 python main_esa_wiki.py -mode batch -batch_file test/batch_tests_esa_wiki.txt
 ```
 
+* **External Semantic Auto-Completion Demo**
+```bash 
+python main_esa_wiki.py -mode autocomplete -prefix "mach" -wiki_path wiki_kb/
+```
+
+## 3. Limitations of the Basic Vector Space Model (VSM)
+

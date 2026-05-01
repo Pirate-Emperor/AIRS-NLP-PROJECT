@@ -112,3 +112,5 @@ Through rigorous baseline testing, several critical theoretical limitations of t
 
 ## 4. Proposed Approaches & Architecture
 
+To address the shortcomings of the exact-match VSM, we propose, implement, and rigorously evaluate the following advanced IR methodologies.
+

@@ -110,3 +110,5 @@ Through rigorous baseline testing, several critical theoretical limitations of t
 | **Inability to Handle Polysemy** | VSM conflates different meanings of the exact same word into a single dimensional axis, ignoring context. | The word *"pitch"* is treated identically whether a document is discussing an aircraft's nose-up/down aerodynamic rotation or the acoustic frequency of a sound. | 
 | **The Zero-Result (OOV) Problem** | When a query contains an Out-of-Vocabulary (OOV) term, the system fails to map it to the vector space, resulting in ignored terms or zero results. | If a user queries *"UFO saucer flight trajectory"*, the system silently drops the OOV terms (*"UFO"*, *"saucer"*) and returns irrelevant documents generally related to aircraft *"flight trajectory"*. | 
 
+## 4. Proposed Approaches & Architecture
+

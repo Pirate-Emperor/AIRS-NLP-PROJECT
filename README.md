@@ -118,3 +118,6 @@ To address the shortcomings of the exact-match VSM, we propose, implement, and r
 
 To ensure rigorous methodology and reproducible research, all proposed approaches are built on top of a standardized execution pipeline supporting two primary modes:
 
+1. **Command Mode:** Single-execution mode where hyperparameters (e.g., dimensions, thresholds) are passed directly via command-line arguments for quick testing and debugging.
+2. **Batch Mode:** Automated hyperparameter sweeping. The system reads a `.txt` file containing lists of configurations, systematically executes them, and aggregates the results.
+

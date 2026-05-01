@@ -62,3 +62,9 @@ We have implemented a highly optimized execution pipeline for the Explicit Seman
   python main_esa.py -mode batch -batch_file test/batch_tests_esa.txt
   ```
 
+* **Semantic Auto-Completion Demo:**
+  Compare traditional lexical prefix matching against ESA concept-based semantic suggestions:
+  ```bash
+  python main_esa.py -mode autocomplete -prefix "aero" -n_concepts 300 -seed 42
+  ```
+

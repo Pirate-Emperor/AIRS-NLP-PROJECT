@@ -251,3 +251,12 @@ class Evaluation():
 
 		reciprocalRank = -1
 
+		true_set = set(str(x) for x in true_doc_IDs)
+		if len(true_set) == 0: return 0.0
+		top_k = [str(x) for x in query_doc_IDs_ordered[:k]]
+		
+		for i, doc_id in enumerate(top_k):
+			if doc_id in true_set: return 1.0 / float(i + 1.0)
+		reciprocalRank = 0.0
+		return reciprocalRank
+

@@ -70,3 +70,10 @@ We have implemented a highly optimized execution pipeline for the Explicit Seman
 
 **5. Generating the External Knowledge Base (For Wiki-ESA):**
 
+Before running the Wikipedia-ESA approach, generate the knowledge base artifacts.
+
+* **Generate a Synthetic Knowledge base for quick testing**
+```bash
+python generate_wiki_kb.py -terms 10000 -concepts 2000 -out wiki_kb/
+```
+

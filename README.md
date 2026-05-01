@@ -121,3 +121,7 @@ To ensure rigorous methodology and reproducible research, all proposed approache
 1. **Command Mode:** Single-execution mode where hyperparameters (e.g., dimensions, thresholds) are passed directly via command-line arguments for quick testing and debugging.
 2. **Batch Mode:** Automated hyperparameter sweeping. The system reads a `.txt` file containing lists of configurations, systematically executes them, and aggregates the results.
 
+* **Automated Logging:** Regardless of the execution mode, all metrics (P@k, R@k, F0.5@k, MAP, nDCG, MRR) and runtime benchmarks (Preprocessing, Indexing, Ranking times) are automatically formatted into an ASCII table in the terminal and appended to both `.txt` and `.json` log files for safe tracking.
+
+### Methodologies
+

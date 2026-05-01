@@ -47,3 +47,12 @@ We have implemented a robust execution pipeline for the Latent Semantic Analysis
 
 * **Outputs:** Both modes will automatically print an ASCII table of results to the terminal and append the metrics to `output/lsa_metrics_log.txt` and `output/lsa_metrics_log.json`.
 
+**4. Running the ESA Pipeline:**
+We have implemented a highly optimized execution pipeline for the Explicit Semantic Analysis (ESA) approach, featuring integrated OOV spell-checking and semantic query auto-completion.
+
+* **Command Mode (Single Run):**
+  Run a single configuration specifying the number of explicit concepts and enabling spell-check:
+  ```bash
+  python main_esa.py -mode command -n_concepts 300 -spellcheck -seed 42 -dataset cranfield/ -out_folder output/
+  ```
+

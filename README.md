@@ -114,3 +114,7 @@ Through rigorous baseline testing, several critical theoretical limitations of t
 
 To address the shortcomings of the exact-match VSM, we propose, implement, and rigorously evaluate the following advanced IR methodologies.
 
+### Execution Modes & Global Logging Architecture
+
+To ensure rigorous methodology and reproducible research, all proposed approaches are built on top of a standardized execution pipeline supporting two primary modes:
+

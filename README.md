@@ -101,3 +101,12 @@ python main_esa_wiki.py -mode autocomplete -prefix "mach" -wiki_path wiki_kb/
 
 ## 3. Limitations of the Basic Vector Space Model (VSM)
 
+Through rigorous baseline testing, several critical theoretical limitations of the basic TF-IDF Vector Space Model were identified. These limitations stem from its inability to understand context, meaning, or structural word relationships.
+
+| Limitation | Description | Cranfield Dataset Example | 
+| :--- | :--- | :--- | 
+| **Bag-of-Words Assumption (Loss of Syntax)** | VSM treats documents as unordered sets of words, stripping away phrasing, syntax, and word order. | The phrases *"boundary layer"* (a crucial aerodynamic concept) and *"layer boundary"* are treated as mathematically identical, losing their specific physical meaning. | 
+| **Inability to Handle Synonymy** | VSM relies exclusively on exact token matching. If a query uses a word, but a relevant document uses a synonym, it registers zero similarity. | A user queries *"airflow speed"*. A highly relevant document (e.g., Doc ID 1) exclusively uses the words *"stream"* and *"velocity"*. The VSM fails to link these identical concepts. | 
+| **Inability to Handle Polysemy** | VSM conflates different meanings of the exact same word into a single dimensional axis, ignoring context. | The word *"pitch"* is treated identically whether a document is discussing an aircraft's nose-up/down aerodynamic rotation or the acoustic frequency of a sound. | 
+| **The Zero-Result (OOV) Problem** | When a query contains an Out-of-Vocabulary (OOV) term, the system fails to map it to the vector space, resulting in ignored terms or zero results. | If a user queries *"UFO saucer flight trajectory"*, the system silently drops the OOV terms (*"UFO"*, *"saucer"*) and returns irrelevant documents generally related to aircraft *"flight trajectory"*. | 
+

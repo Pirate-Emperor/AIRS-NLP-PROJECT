@@ -125,3 +125,17 @@ To ensure rigorous methodology and reproducible research, all proposed approache
 
 ### Methodologies
 
+#### 1. Latent Semantic Analysis (LSA)
+* **Approach:** Applies Singular Value Decomposition (SVD) to the sparse TF-IDF matrix. This compresses the high-dimensional space into a dense, lower-dimensional latent space. 
+* **Benefits:** By projecting words that frequently co-occur into the same dimensions, LSA successfully overcomes **synonymy** and matrix sparsity, allowing conceptual matching even without exact keyword overlap.
+* **Implementation Improvements:** * *Memory Efficiency:* The underlying TF-IDF vectorization was completely rewritten to utilize `scipy.sparse.lil_matrix` and `csr_matrix`. This completely prevents the catastrophic RAM overflow that occurs when attempting to allocate dense matrices for thousands of vocabulary words across thousands of documents.
+  * *Deterministic Reproducibility:* To guarantee the scientific rigor of our hyperparameter testing, the SVD solver is seeded (`random_state=42`), ensuring that metric evaluation is perfectly reproducible across identical batch runs despite the randomized nature of fast SVD algorithms.
+
+#### 2. Explicit Semantic Analysis (ESA)
+* **Approach:** Maps terms and documents to a high-dimensional space of explicit, human-readable concepts. In this implementation, a deterministically seeded subset of the Cranfield corpus itself serves as the external "Explicit Concept" knowledge base, projecting queries and documents into a conceptual semantic space ($X_{ESA} = X_{TFIDF} \cdot T_{KB}$).
+* **Benefits:** Bridges the lexical gap by grounding queries in explicit domain knowledge. Instead of matching exact words, it matches the overlapping *concepts* discussed in both the query and the document (e.g., automatically linking "Mach" to "Velocity" if they frequently share concept documents).
+* **Implementation Improvements:**
+  * *Robustness to Spelling Errors:* Features an integrated Out-Of-Vocabulary (OOV) interception layer. If a query term is missing from the index, the system uses Levenshtein edit distance to automatically correct it to the closest, most frequent domain term (optimized to restrict candidate length differences to $\le 2$) prior to ESA vectorization.
+  * *Semantic Query Auto-Completion:* Introduces a real-time auto-completion engine that contrasts traditional frequency-based lexical prefix matching against ESA-driven semantic suggestions. Typing a prefix not only retrieves lexical matches but also retrieves terms sharing the highest conceptual cosine similarity in the knowledge base.
+  * *Computational Efficiency:* Dense matrix projections across thousands of concepts are computationally expensive; to maintain fast ranking speeds, the pipeline heavily utilizes optimized sparse representations (`csr_matrix`) up until the final vector dot product.
+

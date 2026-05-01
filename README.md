@@ -153,3 +153,15 @@ Experimentation and evaluation are conducted on the **Cranfield Dataset**, a sta
 
 ## 6. Results & Comparative Study
 
+### 6.1 Baseline: Classical Vector Space Model (TF-IDF)
+The initial baseline system was evaluated across all queries using exact-match TF-IDF Cosine Similarity. The results at a cutoff of $k=10$ and globally are as follows:
+
+| Metric | Value @ k=10 | Global Value |
+| :--- | :--- | :--- |
+| **Precision** | 0.2769 | -- |
+| **Recall** | 0.3933 | -- |
+| **F0.5-score** | 0.2816 | -- |
+| **MAP** | 0.3232 | **0.3675** |
+| **nDCG** | 0.4555 | -- |
+| **MRR** | 0.7288 | **0.7327** |
+

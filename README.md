@@ -82,3 +82,15 @@ python generate_wiki_kb.py -terms 10000 -concepts 2000 -out wiki_kb/
 python generate_wiki_kb.py -input enwiki-latest-pages-articles.xml.bz2 -limit 5000 -min_df 5 -out wiki_kb/
 ```
 
+**6. Running the Wikipedia-Based ESA Pipeline:**
+
+* **Command Mode**
+```bash
+python main_esa_wiki.py -mode command -wiki_path wiki_kb/ -spellcheck -dataset cranfield/ -out_folder output/
+```
+
+* **Batch Mode**
+```bash
+python main_esa_wiki.py -mode batch -batch_file test/batch_tests_esa_wiki.txt
+```
+

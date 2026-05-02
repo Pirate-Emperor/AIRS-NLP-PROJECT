@@ -1,0 +1,124 @@
+
+--- Run Timestamp: 2026-04-19 23:25:01 ---
+| W_Weight | Synsets | Spell | P@10   | R@10   | MAP@10 | nDCG@10 | G_MAP    | G_MRR    | Time(s) |
+| 0.00     | 1       | No    | 0.2769 | 0.3933 | 0.3232 | 0.4555  | 0.3675   | 0.7327   | 5.45    |
+| 0.10     | 1       | No    | 0.2800 | 0.3969 | 0.3257 | 0.4583  | 0.3690   | 0.7337   | 2.27    |
+| 0.20     | 1       | No    | 0.2800 | 0.3986 | 0.3265 | 0.4597  | 0.3698   | 0.7370   | 1.61    |
+| 0.50     | 1       | No    | 0.2796 | 0.4005 | 0.3217 | 0.4565  | 0.3646   | 0.7289   | 1.61    |
+| 1.00     | 1       | No    | 0.2644 | 0.3815 | 0.2952 | 0.4260  | 0.3375   | 0.6769   | 1.63    |
+| 0.20     | 3       | No    | 0.2818 | 0.4011 | 0.3241 | 0.4592  | 0.3665   | 0.7357   | 1.60    |
+| 1.00     | 3       | No    | 0.1964 | 0.2918 | 0.1962 | 0.3111  | 0.2484   | 0.5396   | 1.95    |
+| 0.20     | 1       | Yes   | 0.2809 | 0.4015 | 0.3269 | 0.4613  | 0.3696   | 0.7404   | 7.56    |
+---------------------------------------------------------------------------------------------------
+
+--- Run Timestamp: 2026-04-27 19:38:57 ---
+| W_Weight | Synsets | Spell | P@10   | R@10   | MAP@10 | nDCG@10 | G_MAP    | G_MRR    | Time(s) |
+| 0.00     | 1       | No    | 0.2769 | 0.3933 | 0.3232 | 0.4555  | 0.3675   | 0.7327   | 3.59    |
+| 0.05     | 1       | No    | 0.2778 | 0.3952 | 0.3244 | 0.4566  | 0.3684   | 0.7332   | 1.95    |
+| 0.10     | 1       | No    | 0.2800 | 0.3969 | 0.3257 | 0.4583  | 0.3690   | 0.7337   | 1.58    |
+| 0.15     | 1       | No    | 0.2796 | 0.3962 | 0.3260 | 0.4585  | 0.3696   | 0.7348   | 1.59    |
+| 0.20     | 1       | No    | 0.2800 | 0.3986 | 0.3265 | 0.4597  | 0.3698   | 0.7370   | 1.59    |
+| 0.25     | 1       | No    | 0.2796 | 0.3984 | 0.3266 | 0.4598  | 0.3700   | 0.7390   | 1.59    |
+| 0.30     | 1       | No    | 0.2791 | 0.3987 | 0.3262 | 0.4598  | 0.3698   | 0.7391   | 1.98    |
+| 0.40     | 1       | No    | 0.2800 | 0.4003 | 0.3251 | 0.4594  | 0.3683   | 0.7369   | 1.66    |
+| 0.50     | 1       | No    | 0.2796 | 0.4005 | 0.3217 | 0.4565  | 0.3646   | 0.7289   | 1.65    |
+| 1.00     | 1       | No    | 0.2644 | 0.3815 | 0.2952 | 0.4260  | 0.3375   | 0.6769   | 1.58    |
+| 0.10     | 3       | No    | 0.2796 | 0.3967 | 0.3253 | 0.4582  | 0.3689   | 0.7361   | 1.59    |
+| 0.20     | 3       | No    | 0.2818 | 0.4011 | 0.3241 | 0.4592  | 0.3665   | 0.7357   | 1.58    |
+| 0.50     | 3       | No    | 0.2573 | 0.3688 | 0.2897 | 0.4187  | 0.3353   | 0.6808   | 1.59    |
+| 1.00     | 3       | No    | 0.1964 | 0.2918 | 0.1962 | 0.3111  | 0.2484   | 0.5396   | 1.99    |
+| 0.20     | 5       | No    | 0.2818 | 0.4031 | 0.3237 | 0.4591  | 0.3652   | 0.7352   | 1.62    |
+| 0.10     | 1       | Yes   | 0.2809 | 0.3998 | 0.3260 | 0.4598  | 0.3688   | 0.7370   | 7.45    |
+| 0.15     | 1       | Yes   | 0.2804 | 0.3991 | 0.3264 | 0.4600  | 0.3694   | 0.7381   | 7.40    |
+| 0.20     | 1       | Yes   | 0.2809 | 0.4015 | 0.3269 | 0.4613  | 0.3696   | 0.7404   | 7.38    |
+---------------------------------------------------------------------------------------------------
+
+=======================================================
+ WORDNET QUERY EXPANSION DEMO (Target Word: 'pitch')
+ Expand Weight: 0.2 | Top Synsets Evaluated: 3
+=======================================================
+
+ * Sense: pitch.n.01 (Def: the property of sound that varies with variation in the frequency of vibration)
+   -> No distinct synonyms to inject.
+
+ * Sense: pitch.n.02 (Def: (baseball) the act of throwing a baseball by a pitcher to a batter)
+   -> INJECTING SYNONYMS: delivery
+
+ * Sense: pitch.n.03 (Def: a vendor's position (especially on the sidewalk))
+   -> No distinct synonyms to inject.
+
+ [Execution Time: 0.000718s]
+
+
+=======================================================
+ WORDNET QUERY EXPANSION DEMO (Target Word: 'wing')
+ Expand Weight: 0.2 | Top Synsets Evaluated: 2
+=======================================================
+
+ * Sense: wing.n.01 (Def: a movable organ for flying (one of a pair))
+   -> No distinct synonyms to inject.
+
+ * Sense: wing.n.02 (Def: one of the horizontal airfoils on either side of the fuselage of an airplane)
+   -> No distinct synonyms to inject.
+
+ [Execution Time: 0.000064s]
+
+
+=======================================================
+ WORDNET QUERY EXPANSION DEMO (Target Word: 'velocity')
+ Expand Weight: 0.2 | Top Synsets Evaluated: 1
+=======================================================
+
+ * Sense: speed.n.01 (Def: distance travelled per unit time)
+   -> INJECTING SYNONYMS: speed
+
+ [Execution Time: 0.000043s]
+
+
+=======================================================
+ WORDNET QUERY EXPANSION DEMO (Target Word: 'drag')
+ Expand Weight: 0.2 | Top Synsets Evaluated: 3
+=======================================================
+
+ * Sense: drag.n.01 (Def: the phenomenon of resistance to motion through a fluid)
+   -> INJECTING SYNONYMS: retarding force
+
+ * Sense: drag.n.02 (Def: something that slows or delays progress)
+   -> No distinct synonyms to inject.
+
+ * Sense: drag.n.03 (Def: something tedious and boring)
+   -> No distinct synonyms to inject.
+
+ [Execution Time: 0.000052s]
+
+
+=======================================================
+ WORDNET QUERY EXPANSION DEMO (Target Word: 'lift')
+ Expand Weight: 0.2 | Top Synsets Evaluated: 3
+=======================================================
+
+ * Sense: lift.n.01 (Def: the act of giving temporary assistance)
+   -> No distinct synonyms to inject.
+
+ * Sense: aerodynamic_lift.n.01 (Def: the component of the aerodynamic forces acting on an airfoil that opposes gravity)
+   -> INJECTING SYNONYMS: aerodynamic lift
+
+ * Sense: elevation.n.01 (Def: the event of something being raised upward)
+   -> INJECTING SYNONYMS: elevation, raising
+
+ [Execution Time: 0.000059s]
+
+
+=======================================================
+ WORDNET QUERY EXPANSION DEMO (Target Word: 'flow')
+ Expand Weight: 0.2 | Top Synsets Evaluated: 2
+=======================================================
+
+ * Sense: flow.n.01 (Def: the motion characteristic of fluids (liquids or gases))
+   -> INJECTING SYNONYMS: flowing
+
+ * Sense: flow.n.02 (Def: the amount of fluid that flows in a given time)
+   -> INJECTING SYNONYMS: flow rate, rate of flow
+
+ [Execution Time: 0.000051s]
+

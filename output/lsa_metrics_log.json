@@ -1,0 +1,1541 @@
+[
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 150
+        },
+        "metrics": {
+            "P@10": 0.2853,
+            "R@10": 0.4052,
+            "F0.5@10": 0.2902,
+            "MAP@10": 0.3137,
+            "nDCG@10": 0.4465,
+            "MRR@10": 0.6942,
+            "Global_MAP": 0.366,
+            "Global_MRR": 0.6974,
+            "Time_Prep": 3.49,
+            "Time_LSA": 1.56,
+            "Time_Rank": 0.12,
+            "Time_Total": 5.17
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 10
+        },
+        "metrics": {
+            "P@10": 0.1471,
+            "R@10": 0.2017,
+            "F0.5@10": 0.1484,
+            "MAP@10": 0.1322,
+            "nDCG@10": 0.2161,
+            "MRR@10": 0.3617,
+            "Global_MAP": 0.1794,
+            "Global_MRR": 0.3734,
+            "Time_Prep": 3.04,
+            "Time_LSA": 0.24,
+            "Time_Rank": 0.1,
+            "Time_Total": 3.38
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 50
+        },
+        "metrics": {
+            "P@10": 0.2569,
+            "R@10": 0.3524,
+            "F0.5@10": 0.2598,
+            "MAP@10": 0.2642,
+            "nDCG@10": 0.3892,
+            "MRR@10": 0.6177,
+            "Global_MAP": 0.3201,
+            "Global_MRR": 0.6228,
+            "Time_Prep": 1.16,
+            "Time_LSA": 0.3,
+            "Time_Rank": 0.1,
+            "Time_Total": 1.56
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 100
+        },
+        "metrics": {
+            "P@10": 0.2751,
+            "R@10": 0.3826,
+            "F0.5@10": 0.2791,
+            "MAP@10": 0.2944,
+            "nDCG@10": 0.4244,
+            "MRR@10": 0.67,
+            "Global_MAP": 0.3478,
+            "Global_MRR": 0.6741,
+            "Time_Prep": 1.16,
+            "Time_LSA": 0.37,
+            "Time_Rank": 0.1,
+            "Time_Total": 1.63
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 300
+        },
+        "metrics": {
+            "P@10": 0.2982,
+            "R@10": 0.4203,
+            "F0.5@10": 0.3027,
+            "MAP@10": 0.336,
+            "nDCG@10": 0.4701,
+            "MRR@10": 0.7203,
+            "Global_MAP": 0.3819,
+            "Global_MRR": 0.7225,
+            "Time_Prep": 1.15,
+            "Time_LSA": 0.78,
+            "Time_Rank": 0.1,
+            "Time_Total": 2.03
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 500
+        },
+        "metrics": {
+            "P@10": 0.292,
+            "R@10": 0.4142,
+            "F0.5@10": 0.2966,
+            "MAP@10": 0.3362,
+            "nDCG@10": 0.4693,
+            "MRR@10": 0.7234,
+            "Global_MAP": 0.3809,
+            "Global_MRR": 0.7259,
+            "Time_Prep": 1.15,
+            "Time_LSA": 1.06,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.31
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 10
+        },
+        "metrics": {
+            "P@10": 0.1471,
+            "R@10": 0.2017,
+            "F0.5@10": 0.1484,
+            "MAP@10": 0.1322,
+            "nDCG@10": 0.2161,
+            "MRR@10": 0.3617,
+            "Global_MAP": 0.1794,
+            "Global_MRR": 0.3734,
+            "Time_Prep": 3.35,
+            "Time_LSA": 0.25,
+            "Time_Rank": 0.11,
+            "Time_Total": 3.7
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 50
+        },
+        "metrics": {
+            "P@10": 0.2569,
+            "R@10": 0.3524,
+            "F0.5@10": 0.2598,
+            "MAP@10": 0.2642,
+            "nDCG@10": 0.3892,
+            "MRR@10": 0.6177,
+            "Global_MAP": 0.3201,
+            "Global_MRR": 0.6228,
+            "Time_Prep": 1.19,
+            "Time_LSA": 0.31,
+            "Time_Rank": 0.1,
+            "Time_Total": 1.6
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 100
+        },
+        "metrics": {
+            "P@10": 0.2751,
+            "R@10": 0.3826,
+            "F0.5@10": 0.2791,
+            "MAP@10": 0.2944,
+            "nDCG@10": 0.4244,
+            "MRR@10": 0.67,
+            "Global_MAP": 0.3478,
+            "Global_MRR": 0.6741,
+            "Time_Prep": 1.18,
+            "Time_LSA": 0.44,
+            "Time_Rank": 0.1,
+            "Time_Total": 1.72
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 300
+        },
+        "metrics": {
+            "P@10": 0.2982,
+            "R@10": 0.4203,
+            "F0.5@10": 0.3027,
+            "MAP@10": 0.336,
+            "nDCG@10": 0.4701,
+            "MRR@10": 0.7203,
+            "Global_MAP": 0.3819,
+            "Global_MRR": 0.7225,
+            "Time_Prep": 1.21,
+            "Time_LSA": 0.79,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.1
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 500
+        },
+        "metrics": {
+            "P@10": 0.292,
+            "R@10": 0.4142,
+            "F0.5@10": 0.2966,
+            "MAP@10": 0.3362,
+            "nDCG@10": 0.4693,
+            "MRR@10": 0.7234,
+            "Global_MAP": 0.3809,
+            "Global_MRR": 0.7259,
+            "Time_Prep": 1.19,
+            "Time_LSA": 1.19,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.48
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 10
+        },
+        "metrics": {
+            "P@10": 0.1471,
+            "R@10": 0.2017,
+            "F0.5@10": 0.1484,
+            "MAP@10": 0.1322,
+            "nDCG@10": 0.2161,
+            "MRR@10": 0.3617,
+            "Global_MAP": 0.1794,
+            "Global_MRR": 0.3734,
+            "Time_Prep": 3.07,
+            "Time_LSA": 0.24,
+            "Time_Rank": 0.1,
+            "Time_Total": 3.42
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 50
+        },
+        "metrics": {
+            "P@10": 0.2569,
+            "R@10": 0.3524,
+            "F0.5@10": 0.2598,
+            "MAP@10": 0.2642,
+            "nDCG@10": 0.3892,
+            "MRR@10": 0.6177,
+            "Global_MAP": 0.3201,
+            "Global_MRR": 0.6228,
+            "Time_Prep": 1.13,
+            "Time_LSA": 0.3,
+            "Time_Rank": 0.1,
+            "Time_Total": 1.53
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 100
+        },
+        "metrics": {
+            "P@10": 0.2751,
+            "R@10": 0.3826,
+            "F0.5@10": 0.2791,
+            "MAP@10": 0.2944,
+            "nDCG@10": 0.4244,
+            "MRR@10": 0.67,
+            "Global_MAP": 0.3478,
+            "Global_MRR": 0.6741,
+            "Time_Prep": 1.14,
+            "Time_LSA": 0.37,
+            "Time_Rank": 0.1,
+            "Time_Total": 1.62
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 200
+        },
+        "metrics": {
+            "P@10": 0.2907,
+            "R@10": 0.4078,
+            "F0.5@10": 0.2948,
+            "MAP@10": 0.3236,
+            "nDCG@10": 0.4566,
+            "MRR@10": 0.7068,
+            "Global_MAP": 0.3743,
+            "Global_MRR": 0.7093,
+            "Time_Prep": 1.14,
+            "Time_LSA": 0.56,
+            "Time_Rank": 0.1,
+            "Time_Total": 1.8
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 300
+        },
+        "metrics": {
+            "P@10": 0.2982,
+            "R@10": 0.4203,
+            "F0.5@10": 0.3027,
+            "MAP@10": 0.336,
+            "nDCG@10": 0.4701,
+            "MRR@10": 0.7203,
+            "Global_MAP": 0.3819,
+            "Global_MRR": 0.7225,
+            "Time_Prep": 1.13,
+            "Time_LSA": 0.96,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.2
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 400
+        },
+        "metrics": {
+            "P@10": 0.2996,
+            "R@10": 0.4228,
+            "F0.5@10": 0.3041,
+            "MAP@10": 0.3416,
+            "nDCG@10": 0.4759,
+            "MRR@10": 0.7322,
+            "Global_MAP": 0.3836,
+            "Global_MRR": 0.7349,
+            "Time_Prep": 1.13,
+            "Time_LSA": 1.01,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.25
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 500
+        },
+        "metrics": {
+            "P@10": 0.292,
+            "R@10": 0.4142,
+            "F0.5@10": 0.2966,
+            "MAP@10": 0.3362,
+            "nDCG@10": 0.4693,
+            "MRR@10": 0.7234,
+            "Global_MAP": 0.3809,
+            "Global_MRR": 0.7259,
+            "Time_Prep": 1.14,
+            "Time_LSA": 1.12,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.37
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 600
+        },
+        "metrics": {
+            "P@10": 0.288,
+            "R@10": 0.4094,
+            "F0.5@10": 0.2927,
+            "MAP@10": 0.3352,
+            "nDCG@10": 0.4663,
+            "MRR@10": 0.7185,
+            "Global_MAP": 0.3805,
+            "Global_MRR": 0.7215,
+            "Time_Prep": 1.4,
+            "Time_LSA": 1.48,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.99
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 750
+        },
+        "metrics": {
+            "P@10": 0.2858,
+            "R@10": 0.4072,
+            "F0.5@10": 0.2906,
+            "MAP@10": 0.3342,
+            "nDCG@10": 0.466,
+            "MRR@10": 0.7241,
+            "Global_MAP": 0.3779,
+            "Global_MRR": 0.7273,
+            "Time_Prep": 1.13,
+            "Time_LSA": 1.86,
+            "Time_Rank": 0.11,
+            "Time_Total": 3.11
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 1000
+        },
+        "metrics": {
+            "P@10": 0.2844,
+            "R@10": 0.4037,
+            "F0.5@10": 0.2893,
+            "MAP@10": 0.3307,
+            "nDCG@10": 0.4629,
+            "MRR@10": 0.7261,
+            "Global_MAP": 0.373,
+            "Global_MRR": 0.7295,
+            "Time_Prep": 1.12,
+            "Time_LSA": 1.96,
+            "Time_Rank": 0.12,
+            "Time_Total": 3.2
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 350
+        },
+        "metrics": {
+            "P@10": 0.3,
+            "R@10": 0.4242,
+            "F0.5@10": 0.3047,
+            "MAP@10": 0.3422,
+            "nDCG@10": 0.4772,
+            "MRR@10": 0.735,
+            "Global_MAP": 0.3852,
+            "Global_MRR": 0.7381,
+            "Time_Prep": 3.09,
+            "Time_LSA": 0.83,
+            "Time_Rank": 0.11,
+            "Time_Total": 4.03
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 360
+        },
+        "metrics": {
+            "P@10": 0.2987,
+            "R@10": 0.4182,
+            "F0.5@10": 0.303,
+            "MAP@10": 0.3372,
+            "nDCG@10": 0.4709,
+            "MRR@10": 0.7248,
+            "Global_MAP": 0.3806,
+            "Global_MRR": 0.7276,
+            "Time_Prep": 1.18,
+            "Time_LSA": 0.91,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.2
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 370
+        },
+        "metrics": {
+            "P@10": 0.296,
+            "R@10": 0.4139,
+            "F0.5@10": 0.3001,
+            "MAP@10": 0.3387,
+            "nDCG@10": 0.4714,
+            "MRR@10": 0.7276,
+            "Global_MAP": 0.3834,
+            "Global_MRR": 0.7309,
+            "Time_Prep": 1.16,
+            "Time_LSA": 1.19,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.46
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 380
+        },
+        "metrics": {
+            "P@10": 0.2982,
+            "R@10": 0.4229,
+            "F0.5@10": 0.303,
+            "MAP@10": 0.3401,
+            "nDCG@10": 0.4744,
+            "MRR@10": 0.7328,
+            "Global_MAP": 0.383,
+            "Global_MRR": 0.7358,
+            "Time_Prep": 1.17,
+            "Time_LSA": 0.96,
+            "Time_Rank": 0.14,
+            "Time_Total": 2.28
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 390
+        },
+        "metrics": {
+            "P@10": 0.2956,
+            "R@10": 0.414,
+            "F0.5@10": 0.2996,
+            "MAP@10": 0.3364,
+            "nDCG@10": 0.4698,
+            "MRR@10": 0.7252,
+            "Global_MAP": 0.3815,
+            "Global_MRR": 0.7294,
+            "Time_Prep": 1.14,
+            "Time_LSA": 0.92,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.16
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 410
+        },
+        "metrics": {
+            "P@10": 0.296,
+            "R@10": 0.4161,
+            "F0.5@10": 0.3003,
+            "MAP@10": 0.3388,
+            "nDCG@10": 0.4715,
+            "MRR@10": 0.7267,
+            "Global_MAP": 0.3819,
+            "Global_MRR": 0.73,
+            "Time_Prep": 1.17,
+            "Time_LSA": 1.02,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.29
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 420
+        },
+        "metrics": {
+            "P@10": 0.2951,
+            "R@10": 0.4172,
+            "F0.5@10": 0.2997,
+            "MAP@10": 0.3381,
+            "nDCG@10": 0.4718,
+            "MRR@10": 0.732,
+            "Global_MAP": 0.3822,
+            "Global_MRR": 0.7348,
+            "Time_Prep": 1.37,
+            "Time_LSA": 1.78,
+            "Time_Rank": 0.11,
+            "Time_Total": 3.27
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 430
+        },
+        "metrics": {
+            "P@10": 0.2938,
+            "R@10": 0.4141,
+            "F0.5@10": 0.2981,
+            "MAP@10": 0.3375,
+            "nDCG@10": 0.4708,
+            "MRR@10": 0.7308,
+            "Global_MAP": 0.3821,
+            "Global_MRR": 0.7341,
+            "Time_Prep": 1.13,
+            "Time_LSA": 1.02,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.26
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 440
+        },
+        "metrics": {
+            "P@10": 0.2933,
+            "R@10": 0.4137,
+            "F0.5@10": 0.2979,
+            "MAP@10": 0.3387,
+            "nDCG@10": 0.4716,
+            "MRR@10": 0.7327,
+            "Global_MAP": 0.3836,
+            "Global_MRR": 0.7357,
+            "Time_Prep": 1.15,
+            "Time_LSA": 0.91,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.17
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 450
+        },
+        "metrics": {
+            "P@10": 0.2942,
+            "R@10": 0.4176,
+            "F0.5@10": 0.299,
+            "MAP@10": 0.3371,
+            "nDCG@10": 0.4703,
+            "MRR@10": 0.7232,
+            "Global_MAP": 0.3818,
+            "Global_MRR": 0.7248,
+            "Time_Prep": 1.14,
+            "Time_LSA": 0.92,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.17
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 350
+        },
+        "metrics": {
+            "P@10": 0.3,
+            "R@10": 0.4242,
+            "F0.5@10": 0.3047,
+            "MAP@10": 0.3422,
+            "nDCG@10": 0.4772,
+            "MRR@10": 0.735,
+            "Global_MAP": 0.3852,
+            "Global_MRR": 0.7381,
+            "Time_Prep": 3.0,
+            "Time_LSA": 1.28,
+            "Time_Rank": 0.11,
+            "Time_Total": 4.39
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 360
+        },
+        "metrics": {
+            "P@10": 0.2987,
+            "R@10": 0.4182,
+            "F0.5@10": 0.303,
+            "MAP@10": 0.3372,
+            "nDCG@10": 0.4709,
+            "MRR@10": 0.7248,
+            "Global_MAP": 0.3806,
+            "Global_MRR": 0.7276,
+            "Time_Prep": 1.17,
+            "Time_LSA": 0.88,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.16
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 370
+        },
+        "metrics": {
+            "P@10": 0.296,
+            "R@10": 0.4139,
+            "F0.5@10": 0.3001,
+            "MAP@10": 0.3387,
+            "nDCG@10": 0.4714,
+            "MRR@10": 0.7276,
+            "Global_MAP": 0.3834,
+            "Global_MRR": 0.7309,
+            "Time_Prep": 1.16,
+            "Time_LSA": 0.83,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.09
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 380
+        },
+        "metrics": {
+            "P@10": 0.2982,
+            "R@10": 0.4229,
+            "F0.5@10": 0.303,
+            "MAP@10": 0.3401,
+            "nDCG@10": 0.4744,
+            "MRR@10": 0.7328,
+            "Global_MAP": 0.383,
+            "Global_MRR": 0.7358,
+            "Time_Prep": 1.18,
+            "Time_LSA": 0.87,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.16
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 390
+        },
+        "metrics": {
+            "P@10": 0.2956,
+            "R@10": 0.414,
+            "F0.5@10": 0.2996,
+            "MAP@10": 0.3364,
+            "nDCG@10": 0.4698,
+            "MRR@10": 0.7252,
+            "Global_MAP": 0.3815,
+            "Global_MRR": 0.7294,
+            "Time_Prep": 1.16,
+            "Time_LSA": 0.95,
+            "Time_Rank": 0.1,
+            "Time_Total": 2.21
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 410
+        },
+        "metrics": {
+            "P@10": 0.296,
+            "R@10": 0.4161,
+            "F0.5@10": 0.3003,
+            "MAP@10": 0.3388,
+            "nDCG@10": 0.4715,
+            "MRR@10": 0.7267,
+            "Global_MAP": 0.3819,
+            "Global_MRR": 0.73,
+            "Time_Prep": 1.18,
+            "Time_LSA": 1.13,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.42
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 420
+        },
+        "metrics": {
+            "P@10": 0.2951,
+            "R@10": 0.4172,
+            "F0.5@10": 0.2997,
+            "MAP@10": 0.3381,
+            "nDCG@10": 0.4718,
+            "MRR@10": 0.732,
+            "Global_MAP": 0.3822,
+            "Global_MRR": 0.7348,
+            "Time_Prep": 1.39,
+            "Time_LSA": 1.33,
+            "Time_Rank": 0.18,
+            "Time_Total": 2.9
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 430
+        },
+        "metrics": {
+            "P@10": 0.2938,
+            "R@10": 0.4141,
+            "F0.5@10": 0.2981,
+            "MAP@10": 0.3375,
+            "nDCG@10": 0.4708,
+            "MRR@10": 0.7308,
+            "Global_MAP": 0.3821,
+            "Global_MRR": 0.7341,
+            "Time_Prep": 1.16,
+            "Time_LSA": 1.08,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.35
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 440
+        },
+        "metrics": {
+            "P@10": 0.2933,
+            "R@10": 0.4137,
+            "F0.5@10": 0.2979,
+            "MAP@10": 0.3387,
+            "nDCG@10": 0.4716,
+            "MRR@10": 0.7327,
+            "Global_MAP": 0.3836,
+            "Global_MRR": 0.7357,
+            "Time_Prep": 1.16,
+            "Time_LSA": 1.59,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.87
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 450
+        },
+        "metrics": {
+            "P@10": 0.2942,
+            "R@10": 0.4176,
+            "F0.5@10": 0.299,
+            "MAP@10": 0.3371,
+            "nDCG@10": 0.4703,
+            "MRR@10": 0.7232,
+            "Global_MAP": 0.3818,
+            "Global_MRR": 0.7248,
+            "Time_Prep": 1.15,
+            "Time_LSA": 0.93,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.18
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 310
+        },
+        "metrics": {
+            "P@10": 0.3018,
+            "R@10": 0.4264,
+            "F0.5@10": 0.3064,
+            "MAP@10": 0.3393,
+            "nDCG@10": 0.475,
+            "MRR@10": 0.7279,
+            "Global_MAP": 0.3833,
+            "Global_MRR": 0.7302,
+            "Time_Prep": 3.0,
+            "Time_LSA": 0.82,
+            "Time_Rank": 0.11,
+            "Time_Total": 3.93
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 320
+        },
+        "metrics": {
+            "P@10": 0.2996,
+            "R@10": 0.4191,
+            "F0.5@10": 0.3037,
+            "MAP@10": 0.3396,
+            "nDCG@10": 0.4726,
+            "MRR@10": 0.7237,
+            "Global_MAP": 0.3838,
+            "Global_MRR": 0.7275,
+            "Time_Prep": 1.17,
+            "Time_LSA": 0.74,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.03
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 330
+        },
+        "metrics": {
+            "P@10": 0.2956,
+            "R@10": 0.4165,
+            "F0.5@10": 0.3,
+            "MAP@10": 0.3348,
+            "nDCG@10": 0.469,
+            "MRR@10": 0.7249,
+            "Global_MAP": 0.381,
+            "Global_MRR": 0.7284,
+            "Time_Prep": 1.15,
+            "Time_LSA": 0.72,
+            "Time_Rank": 0.11,
+            "Time_Total": 1.98
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 340
+        },
+        "metrics": {
+            "P@10": 0.2956,
+            "R@10": 0.4157,
+            "F0.5@10": 0.2996,
+            "MAP@10": 0.3392,
+            "nDCG@10": 0.4717,
+            "MRR@10": 0.7297,
+            "Global_MAP": 0.3841,
+            "Global_MRR": 0.7327,
+            "Time_Prep": 1.14,
+            "Time_LSA": 0.84,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.09
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 350
+        },
+        "metrics": {
+            "P@10": 0.3,
+            "R@10": 0.4242,
+            "F0.5@10": 0.3047,
+            "MAP@10": 0.3422,
+            "nDCG@10": 0.4772,
+            "MRR@10": 0.735,
+            "Global_MAP": 0.3852,
+            "Global_MRR": 0.7381,
+            "Time_Prep": 1.14,
+            "Time_LSA": 0.87,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.11
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 360
+        },
+        "metrics": {
+            "P@10": 0.2987,
+            "R@10": 0.4182,
+            "F0.5@10": 0.303,
+            "MAP@10": 0.3372,
+            "nDCG@10": 0.4709,
+            "MRR@10": 0.7248,
+            "Global_MAP": 0.3806,
+            "Global_MRR": 0.7276,
+            "Time_Prep": 1.13,
+            "Time_LSA": 0.84,
+            "Time_Rank": 0.12,
+            "Time_Total": 2.09
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 370
+        },
+        "metrics": {
+            "P@10": 0.296,
+            "R@10": 0.4139,
+            "F0.5@10": 0.3001,
+            "MAP@10": 0.3387,
+            "nDCG@10": 0.4714,
+            "MRR@10": 0.7276,
+            "Global_MAP": 0.3834,
+            "Global_MRR": 0.7309,
+            "Time_Prep": 1.38,
+            "Time_LSA": 0.8,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.29
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 380
+        },
+        "metrics": {
+            "P@10": 0.2982,
+            "R@10": 0.4229,
+            "F0.5@10": 0.303,
+            "MAP@10": 0.3401,
+            "nDCG@10": 0.4744,
+            "MRR@10": 0.7328,
+            "Global_MAP": 0.383,
+            "Global_MRR": 0.7358,
+            "Time_Prep": 1.14,
+            "Time_LSA": 0.81,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.06
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 310
+        },
+        "metrics": {
+            "P@10": 0.3018,
+            "R@10": 0.4264,
+            "F0.5@10": 0.3064,
+            "MAP@10": 0.3393,
+            "nDCG@10": 0.475,
+            "MRR@10": 0.7279,
+            "Global_MAP": 0.3833,
+            "Global_MRR": 0.7302,
+            "Time_Prep": 3.15,
+            "Time_LSA": 0.75,
+            "Time_Rank": 0.11,
+            "Time_Total": 4.01
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 320
+        },
+        "metrics": {
+            "P@10": 0.2996,
+            "R@10": 0.4191,
+            "F0.5@10": 0.3037,
+            "MAP@10": 0.3396,
+            "nDCG@10": 0.4726,
+            "MRR@10": 0.7237,
+            "Global_MAP": 0.3838,
+            "Global_MRR": 0.7275,
+            "Time_Prep": 1.18,
+            "Time_LSA": 1.0,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.29
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 330
+        },
+        "metrics": {
+            "P@10": 0.2956,
+            "R@10": 0.4165,
+            "F0.5@10": 0.3,
+            "MAP@10": 0.3348,
+            "nDCG@10": 0.469,
+            "MRR@10": 0.7249,
+            "Global_MAP": 0.381,
+            "Global_MRR": 0.7284,
+            "Time_Prep": 1.17,
+            "Time_LSA": 0.97,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.26
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 340
+        },
+        "metrics": {
+            "P@10": 0.2956,
+            "R@10": 0.4157,
+            "F0.5@10": 0.2996,
+            "MAP@10": 0.3392,
+            "nDCG@10": 0.4717,
+            "MRR@10": 0.7297,
+            "Global_MAP": 0.3841,
+            "Global_MRR": 0.7327,
+            "Time_Prep": 1.18,
+            "Time_LSA": 1.05,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.33
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 350
+        },
+        "metrics": {
+            "P@10": 0.3,
+            "R@10": 0.4242,
+            "F0.5@10": 0.3047,
+            "MAP@10": 0.3422,
+            "nDCG@10": 0.4772,
+            "MRR@10": 0.735,
+            "Global_MAP": 0.3852,
+            "Global_MRR": 0.7381,
+            "Time_Prep": 1.18,
+            "Time_LSA": 0.99,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.27
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 360
+        },
+        "metrics": {
+            "P@10": 0.2987,
+            "R@10": 0.4182,
+            "F0.5@10": 0.303,
+            "MAP@10": 0.3372,
+            "nDCG@10": 0.4709,
+            "MRR@10": 0.7248,
+            "Global_MAP": 0.3806,
+            "Global_MRR": 0.7276,
+            "Time_Prep": 1.16,
+            "Time_LSA": 1.17,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.43
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 370
+        },
+        "metrics": {
+            "P@10": 0.296,
+            "R@10": 0.4139,
+            "F0.5@10": 0.3001,
+            "MAP@10": 0.3387,
+            "nDCG@10": 0.4714,
+            "MRR@10": 0.7276,
+            "Global_MAP": 0.3834,
+            "Global_MRR": 0.7309,
+            "Time_Prep": 1.46,
+            "Time_LSA": 1.83,
+            "Time_Rank": 0.11,
+            "Time_Total": 3.4
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "lsa_batch_tests.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "n_components": 380
+        },
+        "metrics": {
+            "P@10": 0.2982,
+            "R@10": 0.4229,
+            "F0.5@10": 0.303,
+            "MAP@10": 0.3401,
+            "nDCG@10": 0.4744,
+            "MRR@10": 0.7328,
+            "Global_MAP": 0.383,
+            "Global_MRR": 0.7358,
+            "Time_Prep": 1.18,
+            "Time_LSA": 1.03,
+            "Time_Rank": 0.11,
+            "Time_Total": 2.32
+        }
+    }
+]

@@ -1,0 +1,96 @@
+
+--- Run Timestamp: 2026-03-30 22:28:31 ---
+| Approach   | W_Limit | Spell | P@10   | R@10   | F@10   | MAP@10 | nDCG@10 | G_MAP    | G_MRR    | Time(s) |
+| Wiki-ESA   | 1000    | No    | 0.1040 | 0.1617 | 0.1076 | 0.1059 | 0.1809  | 0.1334   | 0.3770   | 5.47    |
+| Wiki-ESA   | 5000    | No    | 0.1302 | 0.2018 | 0.1346 | 0.1234 | 0.2103  | 0.1585   | 0.3876   | 5.31    |
+| Wiki-ESA   | 10000   | No    | 0.1467 | 0.2209 | 0.1503 | 0.1419 | 0.2393  | 0.1760   | 0.4632   | 7.06    |
+| Wiki-ESA   | 80000   | No    | 0.1516 | 0.2282 | 0.1558 | 0.1501 | 0.2491  | 0.1861   | 0.4728   | 32.75   |
+| Wiki-ESA   | 5000    | Yes   | 0.1293 | 0.2001 | 0.1337 | 0.1242 | 0.2105  | 0.1592   | 0.3924   | 10.69   |
+| Wiki-ESA   | 5000    | No    | 0.1302 | 0.2018 | 0.1346 | 0.1234 | 0.2103  | 0.1585   | 0.3876   | 5.19    |
+| Wiki-ESA   | 5000    | No    | 0.1302 | 0.2018 | 0.1346 | 0.1234 | 0.2103  | 0.1585   | 0.3876   | 4.60    |
+| Wiki-ESA   | 5000    | No    | 0.1302 | 0.2018 | 0.1346 | 0.1234 | 0.2103  | 0.1585   | 0.3876   | 4.61    |
+--------------------------------------------------------------------------------------------------------------
+
+--- Run Timestamp: 2026-04-13 19:40:16 ---
+| Approach   | W_Limit | Spell | P@10   | R@10   | F@10   | MAP@10 | nDCG@10 | G_MAP    | G_MRR    | Time(s) |
+| Wiki-ESA   | 1000    | No    | 0.1040 | 0.1617 | 0.1076 | 0.1059 | 0.1809  | 0.1334   | 0.3770   | 3.92    |
+| Wiki-ESA   | 5000    | No    | 0.1302 | 0.2018 | 0.1346 | 0.1234 | 0.2103  | 0.1585   | 0.3876   | 2.92    |
+| Wiki-ESA   | 10000   | No    | 0.1467 | 0.2209 | 0.1503 | 0.1419 | 0.2393  | 0.1760   | 0.4632   | 4.00    |
+| Wiki-ESA   | 80000   | No    | 0.1516 | 0.2282 | 0.1558 | 0.1501 | 0.2491  | 0.1861   | 0.4728   | 16.95   |
+| Wiki-ESA   | 5000    | Yes   | 0.1293 | 0.2001 | 0.1337 | 0.1242 | 0.2105  | 0.1592   | 0.3924   | 8.48    |
+--------------------------------------------------------------------------------------------------------------
+
+--- Run Timestamp: 2026-05-02 23:44:03 ---
+| Approach   | W_Limit | Spell | P@10   | R@10   | F@10   | MAP@10 | nDCG@10 | G_MAP    | G_MRR    | Time(s) |
+| Wiki-ESA   | 1000    | No    | 0.1040 | 0.1617 | 0.1076 | 0.1059 | 0.1809  | 0.1334   | 0.3770   | 3.64    |
+| Wiki-ESA   | 5000    | No    | 0.1302 | 0.2018 | 0.1346 | 0.1234 | 0.2103  | 0.1585   | 0.3876   | 2.93    |
+| Wiki-ESA   | 10000   | No    | 0.1467 | 0.2209 | 0.1503 | 0.1419 | 0.2393  | 0.1760   | 0.4632   | 4.12    |
+| Wiki-ESA   | 80000   | No    | 0.1516 | 0.2282 | 0.1558 | 0.1501 | 0.2491  | 0.1861   | 0.4728   | 16.75   |
+| Wiki-ESA   | 5000    | Yes   | 0.1293 | 0.2001 | 0.1337 | 0.1242 | 0.2105  | 0.1592   | 0.3924   | 8.62    |
+--------------------------------------------------------------------------------------------------------------
+
+=======================================================
+ EXTERNAL WIKI-ESA AUTOCOMPLETE DEMO (Prefix: 'mach')
+=======================================================
+
+1. Lexical Prefix Matching (Local Corpus Frequency):
+   1. mach (Local Frequency: 812)
+   2. machine (Local Frequency: 27)
+   3. mach-number (Local Frequency: 4)
+   4. mach-number-8.0 (Local Frequency: 1)
+   5. mach-zehnder (Local Frequency: 1)
+   [Execution Time: 0.000883 seconds]
+
+2. Wikipedia-Grounded Semantic Suggestion (Global Knowledge):
+   (Resolved typed prefix 'mach' -> Local Root: 'mach')
+   1. subsonic (Wiki Concept Cosine Similarity: 0.8274)
+   2. supersonic (Wiki Concept Cosine Similarity: 0.7578)
+   3. hypersonic (Wiki Concept Cosine Similarity: 0.6767)
+   4. airlaunched (Wiki Concept Cosine Similarity: 0.6292)
+   5. cruise (Wiki Concept Cosine Similarity: 0.5768)
+   [Execution Time: 0.073277 seconds]
+
+
+=======================================================
+ EXTERNAL WIKI-ESA AUTOCOMPLETE DEMO (Prefix: 'aero')
+=======================================================
+
+1. Lexical Prefix Matching (Local Corpus Frequency):
+   1. aerodynamic (Local Frequency: 267)
+   2. aerofoil (Local Frequency: 59)
+   3. aerodynamics (Local Frequency: 25)
+   4. aeroelastic (Local Frequency: 20)
+   5. aeronautical (Local Frequency: 12)
+   [Execution Time: 0.000726 seconds]
+
+2. Wikipedia-Grounded Semantic Suggestion (Global Knowledge):
+   (Resolved typed prefix 'aero' -> Local Root: 'aerodynamic')
+   1. aerodynamics (Wiki Concept Cosine Similarity: 0.6482)
+   2. compressible (Wiki Concept Cosine Similarity: 0.5676)
+   3. navierstokes (Wiki Concept Cosine Similarity: 0.5574)
+   4. subsonic (Wiki Concept Cosine Similarity: 0.5484)
+   5. alfa (Wiki Concept Cosine Similarity: 0.5438)
+   [Execution Time: 0.075705 seconds]
+
+
+=======================================================
+ EXTERNAL WIKI-ESA AUTOCOMPLETE DEMO (Prefix: 'flow')
+=======================================================
+
+1. Lexical Prefix Matching (Local Corpus Frequency):
+   1. flow (Local Frequency: 1954)
+   2. flowing (Local Frequency: 6)
+   3. flown (Local Frequency: 3)
+   4. flowmeters (Local Frequency: 2)
+   5. flow-visualization (Local Frequency: 1)
+   [Execution Time: 0.000763 seconds]
+
+2. Wikipedia-Grounded Semantic Suggestion (Global Knowledge):
+   (Resolved typed prefix 'flow' -> Local Root: 'flow')
+   1. compressible (Wiki Concept Cosine Similarity: 0.6774)
+   2. flows (Wiki Concept Cosine Similarity: 0.6664)
+   3. aerodynamics (Wiki Concept Cosine Similarity: 0.6607)
+   4. navierstokes (Wiki Concept Cosine Similarity: 0.6525)
+   5. incompressible (Wiki Concept Cosine Similarity: 0.5892)
+   [Execution Time: 0.073969 seconds]
+

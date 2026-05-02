@@ -1,0 +1,713 @@
+[
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 1000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "reducer": "lemmatizer",
+            "spellcheck": false,
+            "seed": 42,
+            "prefix": "aero"
+        },
+        "metrics": {
+            "P@10": 0.104,
+            "R@10": 0.1617,
+            "F0.5@10": 0.1076,
+            "MAP@10": 0.1059,
+            "nDCG@10": 0.1809,
+            "MRR@10": 0.3639,
+            "Global_MAP": 0.1334,
+            "Global_MRR": 0.377,
+            "Time_Prep": 3.35,
+            "Time_Wiki": 1.87,
+            "Time_Rank": 0.25,
+            "Time_Total": 5.47
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 5000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "reducer": "lemmatizer",
+            "spellcheck": false,
+            "seed": 42,
+            "prefix": "aero"
+        },
+        "metrics": {
+            "P@10": 0.1302,
+            "R@10": 0.2018,
+            "F0.5@10": 0.1346,
+            "MAP@10": 0.1234,
+            "nDCG@10": 0.2103,
+            "MRR@10": 0.3751,
+            "Global_MAP": 0.1585,
+            "Global_MRR": 0.3876,
+            "Time_Prep": 1.2,
+            "Time_Wiki": 3.07,
+            "Time_Rank": 1.04,
+            "Time_Total": 5.31
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 10000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "reducer": "lemmatizer",
+            "spellcheck": false,
+            "seed": 42,
+            "prefix": "aero"
+        },
+        "metrics": {
+            "P@10": 0.1467,
+            "R@10": 0.2209,
+            "F0.5@10": 0.1503,
+            "MAP@10": 0.1419,
+            "nDCG@10": 0.2393,
+            "MRR@10": 0.4526,
+            "Global_MAP": 0.176,
+            "Global_MRR": 0.4632,
+            "Time_Prep": 1.18,
+            "Time_Wiki": 3.91,
+            "Time_Rank": 1.98,
+            "Time_Total": 7.06
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 80000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "reducer": "lemmatizer",
+            "spellcheck": false,
+            "seed": 42,
+            "prefix": "aero"
+        },
+        "metrics": {
+            "P@10": 0.1516,
+            "R@10": 0.2282,
+            "F0.5@10": 0.1558,
+            "MAP@10": 0.1501,
+            "nDCG@10": 0.2491,
+            "MRR@10": 0.4629,
+            "Global_MAP": 0.1861,
+            "Global_MRR": 0.4728,
+            "Time_Prep": 1.27,
+            "Time_Wiki": 19.67,
+            "Time_Rank": 11.81,
+            "Time_Total": 32.75
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 5000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "reducer": "lemmatizer",
+            "spellcheck": true,
+            "seed": 42,
+            "prefix": "aero"
+        },
+        "metrics": {
+            "P@10": 0.1293,
+            "R@10": 0.2001,
+            "F0.5@10": 0.1337,
+            "MAP@10": 0.1242,
+            "nDCG@10": 0.2105,
+            "MRR@10": 0.3791,
+            "Global_MAP": 0.1592,
+            "Global_MRR": 0.3924,
+            "Time_Prep": 1.16,
+            "Time_Wiki": 2.47,
+            "Time_Rank": 7.07,
+            "Time_Total": 10.69
+        }
+    },
+    {
+        "args": {
+            "mode": "autocomplete",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 5000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "reducer": "lemmatizer",
+            "spellcheck": false,
+            "seed": 42,
+            "prefix": "mach"
+        },
+        "metrics": {
+            "P@10": 0.1302,
+            "R@10": 0.2018,
+            "F0.5@10": 0.1346,
+            "MAP@10": 0.1234,
+            "nDCG@10": 0.2103,
+            "MRR@10": 0.3751,
+            "Global_MAP": 0.1585,
+            "Global_MRR": 0.3876,
+            "Time_Prep": 1.42,
+            "Time_Wiki": 2.63,
+            "Time_Rank": 1.14,
+            "Time_Total": 5.19
+        }
+    },
+    {
+        "args": {
+            "mode": "autocomplete",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 5000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "reducer": "lemmatizer",
+            "spellcheck": false,
+            "seed": 42,
+            "prefix": "aero"
+        },
+        "metrics": {
+            "P@10": 0.1302,
+            "R@10": 0.2018,
+            "F0.5@10": 0.1346,
+            "MAP@10": 0.1234,
+            "nDCG@10": 0.2103,
+            "MRR@10": 0.3751,
+            "Global_MAP": 0.1585,
+            "Global_MRR": 0.3876,
+            "Time_Prep": 1.16,
+            "Time_Wiki": 2.47,
+            "Time_Rank": 0.97,
+            "Time_Total": 4.6
+        }
+    },
+    {
+        "args": {
+            "mode": "autocomplete",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 5000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "reducer": "lemmatizer",
+            "spellcheck": false,
+            "seed": 42,
+            "prefix": "flow"
+        },
+        "metrics": {
+            "P@10": 0.1302,
+            "R@10": 0.2018,
+            "F0.5@10": 0.1346,
+            "MAP@10": 0.1234,
+            "nDCG@10": 0.2103,
+            "MRR@10": 0.3751,
+            "Global_MAP": 0.1585,
+            "Global_MRR": 0.3876,
+            "Time_Prep": 1.15,
+            "Time_Wiki": 2.5,
+            "Time_Rank": 0.96,
+            "Time_Total": 4.61
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 1000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "spellcheck": false,
+            "seed": 42,
+            "prefix": "aero"
+        },
+        "metrics": {
+            "P@10": 0.104,
+            "R@10": 0.1617,
+            "F0.5@10": 0.1076,
+            "MAP@10": 0.1059,
+            "nDCG@10": 0.1809,
+            "MRR@10": 0.3639,
+            "Global_MAP": 0.1334,
+            "Global_MRR": 0.377,
+            "Time_Total": 3.92
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 5000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "spellcheck": false,
+            "seed": 42,
+            "prefix": "aero"
+        },
+        "metrics": {
+            "P@10": 0.1302,
+            "R@10": 0.2018,
+            "F0.5@10": 0.1346,
+            "MAP@10": 0.1234,
+            "nDCG@10": 0.2103,
+            "MRR@10": 0.3751,
+            "Global_MAP": 0.1585,
+            "Global_MRR": 0.3876,
+            "Time_Total": 2.92
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 10000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "spellcheck": false,
+            "seed": 42,
+            "prefix": "aero"
+        },
+        "metrics": {
+            "P@10": 0.1467,
+            "R@10": 0.2209,
+            "F0.5@10": 0.1503,
+            "MAP@10": 0.1419,
+            "nDCG@10": 0.2393,
+            "MRR@10": 0.4526,
+            "Global_MAP": 0.176,
+            "Global_MRR": 0.4632,
+            "Time_Total": 4.0
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 80000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "spellcheck": false,
+            "seed": 42,
+            "prefix": "aero"
+        },
+        "metrics": {
+            "P@10": 0.1516,
+            "R@10": 0.2282,
+            "F0.5@10": 0.1558,
+            "MAP@10": 0.1501,
+            "nDCG@10": 0.2491,
+            "MRR@10": 0.4629,
+            "Global_MAP": 0.1861,
+            "Global_MRR": 0.4728,
+            "Time_Total": 16.95
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 5000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "spellcheck": true,
+            "seed": 42,
+            "prefix": "aero"
+        },
+        "metrics": {
+            "P@10": 0.1293,
+            "R@10": 0.2001,
+            "F0.5@10": 0.1337,
+            "MAP@10": 0.1242,
+            "nDCG@10": 0.2105,
+            "MRR@10": 0.3791,
+            "Global_MAP": 0.1592,
+            "Global_MRR": 0.3924,
+            "Time_Total": 8.48
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 1000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "spellcheck": false,
+            "seed": 42,
+            "prefix": "aero"
+        },
+        "metrics": {
+            "P@10": 0.104,
+            "R@10": 0.1617,
+            "F0.5@10": 0.1076,
+            "MAP@10": 0.1059,
+            "nDCG@10": 0.1809,
+            "MRR@10": 0.3639,
+            "Global_MAP": 0.1334,
+            "Global_MRR": 0.377,
+            "Time_Total": 3.64
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 5000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "spellcheck": false,
+            "seed": 42,
+            "prefix": "aero"
+        },
+        "metrics": {
+            "P@10": 0.1302,
+            "R@10": 0.2018,
+            "F0.5@10": 0.1346,
+            "MAP@10": 0.1234,
+            "nDCG@10": 0.2103,
+            "MRR@10": 0.3751,
+            "Global_MAP": 0.1585,
+            "Global_MRR": 0.3876,
+            "Time_Total": 2.93
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 10000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "spellcheck": false,
+            "seed": 42,
+            "prefix": "aero"
+        },
+        "metrics": {
+            "P@10": 0.1467,
+            "R@10": 0.2209,
+            "F0.5@10": 0.1503,
+            "MAP@10": 0.1419,
+            "nDCG@10": 0.2393,
+            "MRR@10": 0.4526,
+            "Global_MAP": 0.176,
+            "Global_MRR": 0.4632,
+            "Time_Total": 4.12
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 80000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "spellcheck": false,
+            "seed": 42,
+            "prefix": "aero"
+        },
+        "metrics": {
+            "P@10": 0.1516,
+            "R@10": 0.2282,
+            "F0.5@10": 0.1558,
+            "MAP@10": 0.1501,
+            "nDCG@10": 0.2491,
+            "MRR@10": 0.4629,
+            "Global_MAP": 0.1861,
+            "Global_MRR": 0.4728,
+            "Time_Total": 16.75
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 5000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "spellcheck": true,
+            "seed": 42,
+            "prefix": "aero"
+        },
+        "metrics": {
+            "P@10": 0.1293,
+            "R@10": 0.2001,
+            "F0.5@10": 0.1337,
+            "MAP@10": 0.1242,
+            "nDCG@10": 0.2105,
+            "MRR@10": 0.3791,
+            "Global_MAP": 0.1592,
+            "Global_MRR": 0.3924,
+            "Time_Total": 8.62
+        }
+    },
+    {
+        "args": {
+            "mode": "autocomplete",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 5000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "spellcheck": false,
+            "seed": 42,
+            "prefix": "mach"
+        },
+        "demo_results": {
+            "demo_type": "esa_wiki_autocomplete",
+            "prefix": "mach",
+            "wiki_limit": 5000,
+            "lexical_execution_time": 0.000883,
+            "lexical_results": [
+                {
+                    "word": "mach",
+                    "frequency": 812
+                },
+                {
+                    "word": "machine",
+                    "frequency": 27
+                },
+                {
+                    "word": "mach-number",
+                    "frequency": 4
+                },
+                {
+                    "word": "mach-number-8.0",
+                    "frequency": 1
+                },
+                {
+                    "word": "mach-zehnder",
+                    "frequency": 1
+                }
+            ],
+            "semantic_execution_time": 0.073277,
+            "target_word_resolved": "mach",
+            "semantic_results": [
+                {
+                    "word": "subsonic",
+                    "similarity": 0.8274167776107788
+                },
+                {
+                    "word": "supersonic",
+                    "similarity": 0.7577575445175171
+                },
+                {
+                    "word": "hypersonic",
+                    "similarity": 0.6766693592071533
+                },
+                {
+                    "word": "airlaunched",
+                    "similarity": 0.6291609406471252
+                },
+                {
+                    "word": "cruise",
+                    "similarity": 0.576789915561676
+                }
+            ]
+        }
+    },
+    {
+        "args": {
+            "mode": "autocomplete",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 5000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "spellcheck": false,
+            "seed": 42,
+            "prefix": "aero"
+        },
+        "demo_results": {
+            "demo_type": "esa_wiki_autocomplete",
+            "prefix": "aero",
+            "wiki_limit": 5000,
+            "lexical_execution_time": 0.000726,
+            "lexical_results": [
+                {
+                    "word": "aerodynamic",
+                    "frequency": 267
+                },
+                {
+                    "word": "aerofoil",
+                    "frequency": 59
+                },
+                {
+                    "word": "aerodynamics",
+                    "frequency": 25
+                },
+                {
+                    "word": "aeroelastic",
+                    "frequency": 20
+                },
+                {
+                    "word": "aeronautical",
+                    "frequency": 12
+                }
+            ],
+            "semantic_execution_time": 0.075705,
+            "target_word_resolved": "aerodynamic",
+            "semantic_results": [
+                {
+                    "word": "aerodynamics",
+                    "similarity": 0.6481544375419617
+                },
+                {
+                    "word": "compressible",
+                    "similarity": 0.5676172375679016
+                },
+                {
+                    "word": "navierstokes",
+                    "similarity": 0.5574331283569336
+                },
+                {
+                    "word": "subsonic",
+                    "similarity": 0.548382043838501
+                },
+                {
+                    "word": "alfa",
+                    "similarity": 0.5438031554222107
+                }
+            ]
+        }
+    },
+    {
+        "args": {
+            "mode": "autocomplete",
+            "batch_file": "test/batch_tests_esa_wiki.txt",
+            "wiki_path": "wiki_kb/",
+            "wiki_limit": 5000,
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "spellcheck": false,
+            "seed": 42,
+            "prefix": "flow"
+        },
+        "demo_results": {
+            "demo_type": "esa_wiki_autocomplete",
+            "prefix": "flow",
+            "wiki_limit": 5000,
+            "lexical_execution_time": 0.000763,
+            "lexical_results": [
+                {
+                    "word": "flow",
+                    "frequency": 1954
+                },
+                {
+                    "word": "flowing",
+                    "frequency": 6
+                },
+                {
+                    "word": "flown",
+                    "frequency": 3
+                },
+                {
+                    "word": "flowmeters",
+                    "frequency": 2
+                },
+                {
+                    "word": "flow-visualization",
+                    "frequency": 1
+                }
+            ],
+            "semantic_execution_time": 0.073969,
+            "target_word_resolved": "flow",
+            "semantic_results": [
+                {
+                    "word": "compressible",
+                    "similarity": 0.6773709058761597
+                },
+                {
+                    "word": "flows",
+                    "similarity": 0.6664199233055115
+                },
+                {
+                    "word": "aerodynamics",
+                    "similarity": 0.6606835722923279
+                },
+                {
+                    "word": "navierstokes",
+                    "similarity": 0.6524603962898254
+                },
+                {
+                    "word": "incompressible",
+                    "similarity": 0.589211642742157
+                }
+            ]
+        }
+    }
+]

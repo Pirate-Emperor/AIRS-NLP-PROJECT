@@ -1,0 +1,992 @@
+[
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.0,
+            "top_synsets": 1,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.2769,
+            "R@10": 0.3933,
+            "F0.5@10": 0.2816,
+            "MAP@10": 0.3232,
+            "nDCG@10": 0.4555,
+            "Global_MAP": 0.3675,
+            "Global_MRR": 0.7327,
+            "Time_Prep": 3.99,
+            "Time_Index": 0.57,
+            "Time_Rank": 0.89,
+            "Time_Total": 5.45
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.1,
+            "top_synsets": 1,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.28,
+            "R@10": 0.3969,
+            "F0.5@10": 0.2848,
+            "MAP@10": 0.3257,
+            "nDCG@10": 0.4583,
+            "Global_MAP": 0.369,
+            "Global_MRR": 0.7337,
+            "Time_Prep": 1.2,
+            "Time_Index": 0.25,
+            "Time_Rank": 0.82,
+            "Time_Total": 2.27
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.2,
+            "top_synsets": 1,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.28,
+            "R@10": 0.3986,
+            "F0.5@10": 0.2849,
+            "MAP@10": 0.3265,
+            "nDCG@10": 0.4597,
+            "Global_MAP": 0.3698,
+            "Global_MRR": 0.737,
+            "Time_Prep": 1.21,
+            "Time_Index": 0.26,
+            "Time_Rank": 0.13,
+            "Time_Total": 1.61
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.5,
+            "top_synsets": 1,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.2796,
+            "R@10": 0.4005,
+            "F0.5@10": 0.2849,
+            "MAP@10": 0.3217,
+            "nDCG@10": 0.4565,
+            "Global_MAP": 0.3646,
+            "Global_MRR": 0.7289,
+            "Time_Prep": 1.22,
+            "Time_Index": 0.26,
+            "Time_Rank": 0.13,
+            "Time_Total": 1.61
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 1.0,
+            "top_synsets": 1,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.2644,
+            "R@10": 0.3815,
+            "F0.5@10": 0.27,
+            "MAP@10": 0.2952,
+            "nDCG@10": 0.426,
+            "Global_MAP": 0.3375,
+            "Global_MRR": 0.6769,
+            "Time_Prep": 1.23,
+            "Time_Index": 0.26,
+            "Time_Rank": 0.13,
+            "Time_Total": 1.63
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.2,
+            "top_synsets": 3,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.2818,
+            "R@10": 0.4011,
+            "F0.5@10": 0.2868,
+            "MAP@10": 0.3241,
+            "nDCG@10": 0.4592,
+            "Global_MAP": 0.3665,
+            "Global_MRR": 0.7357,
+            "Time_Prep": 1.22,
+            "Time_Index": 0.24,
+            "Time_Rank": 0.14,
+            "Time_Total": 1.6
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 1.0,
+            "top_synsets": 3,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.1964,
+            "R@10": 0.2918,
+            "F0.5@10": 0.2017,
+            "MAP@10": 0.1962,
+            "nDCG@10": 0.3111,
+            "Global_MAP": 0.2484,
+            "Global_MRR": 0.5396,
+            "Time_Prep": 1.54,
+            "Time_Index": 0.26,
+            "Time_Rank": 0.14,
+            "Time_Total": 1.95
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.2,
+            "top_synsets": 1,
+            "spellcheck": true,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.2809,
+            "R@10": 0.4015,
+            "F0.5@10": 0.2859,
+            "MAP@10": 0.3269,
+            "nDCG@10": 0.4613,
+            "Global_MAP": 0.3696,
+            "Global_MRR": 0.7404,
+            "Time_Prep": 1.23,
+            "Time_Index": 0.26,
+            "Time_Rank": 6.07,
+            "Time_Total": 7.56
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.0,
+            "top_synsets": 1,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.2769,
+            "R@10": 0.3933,
+            "F0.5@10": 0.2816,
+            "MAP@10": 0.3232,
+            "nDCG@10": 0.4555,
+            "Global_MAP": 0.3675,
+            "Global_MRR": 0.7327,
+            "Time_Prep": 3.24,
+            "Time_Index": 0.25,
+            "Time_Rank": 0.1,
+            "Time_Total": 3.59
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.05,
+            "top_synsets": 1,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.2778,
+            "R@10": 0.3952,
+            "F0.5@10": 0.2826,
+            "MAP@10": 0.3244,
+            "nDCG@10": 0.4566,
+            "Global_MAP": 0.3684,
+            "Global_MRR": 0.7332,
+            "Time_Prep": 1.17,
+            "Time_Index": 0.24,
+            "Time_Rank": 0.53,
+            "Time_Total": 1.95
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.1,
+            "top_synsets": 1,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.28,
+            "R@10": 0.3969,
+            "F0.5@10": 0.2848,
+            "MAP@10": 0.3257,
+            "nDCG@10": 0.4583,
+            "Global_MAP": 0.369,
+            "Global_MRR": 0.7337,
+            "Time_Prep": 1.2,
+            "Time_Index": 0.25,
+            "Time_Rank": 0.13,
+            "Time_Total": 1.58
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.15,
+            "top_synsets": 1,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.2796,
+            "R@10": 0.3962,
+            "F0.5@10": 0.2843,
+            "MAP@10": 0.326,
+            "nDCG@10": 0.4585,
+            "Global_MAP": 0.3696,
+            "Global_MRR": 0.7348,
+            "Time_Prep": 1.21,
+            "Time_Index": 0.25,
+            "Time_Rank": 0.13,
+            "Time_Total": 1.59
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.2,
+            "top_synsets": 1,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.28,
+            "R@10": 0.3986,
+            "F0.5@10": 0.2849,
+            "MAP@10": 0.3265,
+            "nDCG@10": 0.4597,
+            "Global_MAP": 0.3698,
+            "Global_MRR": 0.737,
+            "Time_Prep": 1.2,
+            "Time_Index": 0.26,
+            "Time_Rank": 0.13,
+            "Time_Total": 1.59
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.25,
+            "top_synsets": 1,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.2796,
+            "R@10": 0.3984,
+            "F0.5@10": 0.2845,
+            "MAP@10": 0.3266,
+            "nDCG@10": 0.4598,
+            "Global_MAP": 0.37,
+            "Global_MRR": 0.739,
+            "Time_Prep": 1.22,
+            "Time_Index": 0.25,
+            "Time_Rank": 0.13,
+            "Time_Total": 1.59
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.3,
+            "top_synsets": 1,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.2791,
+            "R@10": 0.3987,
+            "F0.5@10": 0.2842,
+            "MAP@10": 0.3262,
+            "nDCG@10": 0.4598,
+            "Global_MAP": 0.3698,
+            "Global_MRR": 0.7391,
+            "Time_Prep": 1.57,
+            "Time_Index": 0.27,
+            "Time_Rank": 0.14,
+            "Time_Total": 1.98
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.4,
+            "top_synsets": 1,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.28,
+            "R@10": 0.4003,
+            "F0.5@10": 0.2853,
+            "MAP@10": 0.3251,
+            "nDCG@10": 0.4594,
+            "Global_MAP": 0.3683,
+            "Global_MRR": 0.7369,
+            "Time_Prep": 1.28,
+            "Time_Index": 0.25,
+            "Time_Rank": 0.13,
+            "Time_Total": 1.66
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.5,
+            "top_synsets": 1,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.2796,
+            "R@10": 0.4005,
+            "F0.5@10": 0.2849,
+            "MAP@10": 0.3217,
+            "nDCG@10": 0.4565,
+            "Global_MAP": 0.3646,
+            "Global_MRR": 0.7289,
+            "Time_Prep": 1.26,
+            "Time_Index": 0.26,
+            "Time_Rank": 0.13,
+            "Time_Total": 1.65
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 1.0,
+            "top_synsets": 1,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.2644,
+            "R@10": 0.3815,
+            "F0.5@10": 0.27,
+            "MAP@10": 0.2952,
+            "nDCG@10": 0.426,
+            "Global_MAP": 0.3375,
+            "Global_MRR": 0.6769,
+            "Time_Prep": 1.2,
+            "Time_Index": 0.24,
+            "Time_Rank": 0.13,
+            "Time_Total": 1.58
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.1,
+            "top_synsets": 3,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.2796,
+            "R@10": 0.3967,
+            "F0.5@10": 0.2844,
+            "MAP@10": 0.3253,
+            "nDCG@10": 0.4582,
+            "Global_MAP": 0.3689,
+            "Global_MRR": 0.7361,
+            "Time_Prep": 1.2,
+            "Time_Index": 0.24,
+            "Time_Rank": 0.14,
+            "Time_Total": 1.59
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.2,
+            "top_synsets": 3,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.2818,
+            "R@10": 0.4011,
+            "F0.5@10": 0.2868,
+            "MAP@10": 0.3241,
+            "nDCG@10": 0.4592,
+            "Global_MAP": 0.3665,
+            "Global_MRR": 0.7357,
+            "Time_Prep": 1.19,
+            "Time_Index": 0.25,
+            "Time_Rank": 0.14,
+            "Time_Total": 1.58
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.5,
+            "top_synsets": 3,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.2573,
+            "R@10": 0.3688,
+            "F0.5@10": 0.2622,
+            "MAP@10": 0.2897,
+            "nDCG@10": 0.4187,
+            "Global_MAP": 0.3353,
+            "Global_MRR": 0.6808,
+            "Time_Prep": 1.2,
+            "Time_Index": 0.25,
+            "Time_Rank": 0.14,
+            "Time_Total": 1.59
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 1.0,
+            "top_synsets": 3,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.1964,
+            "R@10": 0.2918,
+            "F0.5@10": 0.2017,
+            "MAP@10": 0.1962,
+            "nDCG@10": 0.3111,
+            "Global_MAP": 0.2484,
+            "Global_MRR": 0.5396,
+            "Time_Prep": 1.59,
+            "Time_Index": 0.26,
+            "Time_Rank": 0.14,
+            "Time_Total": 1.99
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.2,
+            "top_synsets": 5,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.2818,
+            "R@10": 0.4031,
+            "F0.5@10": 0.287,
+            "MAP@10": 0.3237,
+            "nDCG@10": 0.4591,
+            "Global_MAP": 0.3652,
+            "Global_MRR": 0.7352,
+            "Time_Prep": 1.22,
+            "Time_Index": 0.25,
+            "Time_Rank": 0.15,
+            "Time_Total": 1.62
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.1,
+            "top_synsets": 1,
+            "spellcheck": true,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.2809,
+            "R@10": 0.3998,
+            "F0.5@10": 0.2859,
+            "MAP@10": 0.326,
+            "nDCG@10": 0.4598,
+            "Global_MAP": 0.3688,
+            "Global_MRR": 0.737,
+            "Time_Prep": 1.21,
+            "Time_Index": 0.26,
+            "Time_Rank": 5.98,
+            "Time_Total": 7.45
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.15,
+            "top_synsets": 1,
+            "spellcheck": true,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.2804,
+            "R@10": 0.3991,
+            "F0.5@10": 0.2854,
+            "MAP@10": 0.3264,
+            "nDCG@10": 0.46,
+            "Global_MAP": 0.3694,
+            "Global_MRR": 0.7381,
+            "Time_Prep": 1.17,
+            "Time_Index": 0.25,
+            "Time_Rank": 5.98,
+            "Time_Total": 7.4
+        }
+    },
+    {
+        "args": {
+            "mode": "command",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.2,
+            "top_synsets": 1,
+            "spellcheck": true,
+            "word": "pitch"
+        },
+        "metrics": {
+            "P@10": 0.2809,
+            "R@10": 0.4015,
+            "F0.5@10": 0.2859,
+            "MAP@10": 0.3269,
+            "nDCG@10": 0.4613,
+            "Global_MAP": 0.3696,
+            "Global_MRR": 0.7404,
+            "Time_Prep": 1.17,
+            "Time_Index": 0.24,
+            "Time_Rank": 5.97,
+            "Time_Total": 7.38
+        }
+    },
+    {
+        "args": {
+            "mode": "autocomplete",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.2,
+            "top_synsets": 3,
+            "spellcheck": false,
+            "word": "pitch"
+        },
+        "demo_results": {
+            "demo_type": "wordnet_expansion",
+            "target_word": "pitch",
+            "expand_weight": 0.2,
+            "top_synsets": 3,
+            "execution_time_sec": 0.000718,
+            "expansions": [
+                {
+                    "synset": "pitch.n.01",
+                    "definition": "the property of sound that varies with variation in the frequency of vibration",
+                    "injected_lemmas": []
+                },
+                {
+                    "synset": "pitch.n.02",
+                    "definition": "(baseball) the act of throwing a baseball by a pitcher to a batter",
+                    "injected_lemmas": [
+                        "delivery"
+                    ]
+                },
+                {
+                    "synset": "pitch.n.03",
+                    "definition": "a vendor's position (especially on the sidewalk)",
+                    "injected_lemmas": []
+                }
+            ]
+        }
+    },
+    {
+        "args": {
+            "mode": "autocomplete",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.2,
+            "top_synsets": 2,
+            "spellcheck": false,
+            "word": "wing"
+        },
+        "demo_results": {
+            "demo_type": "wordnet_expansion",
+            "target_word": "wing",
+            "expand_weight": 0.2,
+            "top_synsets": 2,
+            "execution_time_sec": 6.4e-05,
+            "expansions": [
+                {
+                    "synset": "wing.n.01",
+                    "definition": "a movable organ for flying (one of a pair)",
+                    "injected_lemmas": []
+                },
+                {
+                    "synset": "wing.n.02",
+                    "definition": "one of the horizontal airfoils on either side of the fuselage of an airplane",
+                    "injected_lemmas": []
+                }
+            ]
+        }
+    },
+    {
+        "args": {
+            "mode": "autocomplete",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.2,
+            "top_synsets": 1,
+            "spellcheck": false,
+            "word": "velocity"
+        },
+        "demo_results": {
+            "demo_type": "wordnet_expansion",
+            "target_word": "velocity",
+            "expand_weight": 0.2,
+            "top_synsets": 1,
+            "execution_time_sec": 4.3e-05,
+            "expansions": [
+                {
+                    "synset": "speed.n.01",
+                    "definition": "distance travelled per unit time",
+                    "injected_lemmas": [
+                        "speed"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "args": {
+            "mode": "autocomplete",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.2,
+            "top_synsets": 3,
+            "spellcheck": false,
+            "word": "drag"
+        },
+        "demo_results": {
+            "demo_type": "wordnet_expansion",
+            "target_word": "drag",
+            "expand_weight": 0.2,
+            "top_synsets": 3,
+            "execution_time_sec": 5.2e-05,
+            "expansions": [
+                {
+                    "synset": "drag.n.01",
+                    "definition": "the phenomenon of resistance to motion through a fluid",
+                    "injected_lemmas": [
+                        "retarding force"
+                    ]
+                },
+                {
+                    "synset": "drag.n.02",
+                    "definition": "something that slows or delays progress",
+                    "injected_lemmas": []
+                },
+                {
+                    "synset": "drag.n.03",
+                    "definition": "something tedious and boring",
+                    "injected_lemmas": []
+                }
+            ]
+        }
+    },
+    {
+        "args": {
+            "mode": "autocomplete",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.2,
+            "top_synsets": 3,
+            "spellcheck": false,
+            "word": "lift"
+        },
+        "demo_results": {
+            "demo_type": "wordnet_expansion",
+            "target_word": "lift",
+            "expand_weight": 0.2,
+            "top_synsets": 3,
+            "execution_time_sec": 5.9e-05,
+            "expansions": [
+                {
+                    "synset": "lift.n.01",
+                    "definition": "the act of giving temporary assistance",
+                    "injected_lemmas": []
+                },
+                {
+                    "synset": "aerodynamic_lift.n.01",
+                    "definition": "the component of the aerodynamic forces acting on an airfoil that opposes gravity",
+                    "injected_lemmas": [
+                        "aerodynamic lift"
+                    ]
+                },
+                {
+                    "synset": "elevation.n.01",
+                    "definition": "the event of something being raised upward",
+                    "injected_lemmas": [
+                        "elevation",
+                        "raising"
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "args": {
+            "mode": "autocomplete",
+            "batch_file": "test/batch_tests_wn.txt",
+            "dataset": "cranfield/",
+            "out_folder": "output/",
+            "segmenter": "punkt",
+            "tokenizer": "ptb",
+            "reducer": "lemmatizer",
+            "stopword": "nltk",
+            "expand_weight": 0.2,
+            "top_synsets": 2,
+            "spellcheck": false,
+            "word": "flow"
+        },
+        "demo_results": {
+            "demo_type": "wordnet_expansion",
+            "target_word": "flow",
+            "expand_weight": 0.2,
+            "top_synsets": 2,
+            "execution_time_sec": 5.1e-05,
+            "expansions": [
+                {
+                    "synset": "flow.n.01",
+                    "definition": "the motion characteristic of fluids (liquids or gases)",
+                    "injected_lemmas": [
+                        "flowing"
+                    ]
+                },
+                {
+                    "synset": "flow.n.02",
+                    "definition": "the amount of fluid that flows in a given time",
+                    "injected_lemmas": [
+                        "flow rate",
+                        "rate of flow"
+                    ]
+                }
+            ]
+        }
+    }
+]

@@ -260,3 +260,20 @@ class Evaluation():
 		reciprocalRank = 0.0
 		return reciprocalRank
 
+
+	def meanReciprocalRank(self, doc_IDs_ordered, query_ids, qrels, k):
+		"""
+		Computation of Mean Reciprocal Rank (MRR)
+		averaged over all queries
+
+		Parameters
+		----------
+		arg1 : list
+			List of ranked document lists
+		arg2 : list
+			Query IDs
+		arg3 : list
+			Relevance judgments
+		arg4 : int
+			The k value
+

@@ -225,3 +225,19 @@ ESA was tested by simulating an explicit knowledge base using document subsets.
 * **Precision Improvement:** At $k=1000$, ESA achieves a Precision@10 of 0.2818, surpassing the VSM baseline (0.2769).
 * **Conclusion:** *"An algorithm Explicit Semantic Analysis (ESA) is better than the basic Vector Space Model (VSM) with respect to the evaluation measure Precision@10 in the task of ad hoc document retrieval on the specific domain of Cranfield aerodynamics under the assumption that grounding queries in an explicit concept space provides better term weighting for relevant top-tier results."*
 
+#### 6.3.1 Query Auto-Completion Comparison (Prefix: 'mach')
+The table below contrasts the results of Lexical Prefix Matching (Method 1) vs. ESA Semantic Auto-Completion (Method 2).
+
+| Rank | Lexical Suggestion (Method 1) | Frequency | Semantic Suggestion (Method 2) | Concept Similarity |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | mach | 812 | number | 0.8170 |
+| 2 | machine | 27 | varied | 0.4748 |
+| 3 | mach-number | 4 | pressure | 0.4705 |
+| 4 | mach-number-8.0 | 1 | wa | 0.4521 |
+| 5 | mach-zehnder | 1 | free-stream | 0.4462 |
+| **Time** | **0.000619 seconds** | -- | **0.132630 seconds** | -- |
+
+* **Lexical Observation:** Method 1 is significantly faster but only retrieves terms that physically start with the typed prefix.
+* **Semantic Observation:** Method 2 resolves the prefix to the root concept 'mach' and suggests semantically related terms like 'number' and 'pressure', which are contextually relevant to the aerodynamics domain but do not share a prefix.
+
+

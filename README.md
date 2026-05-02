@@ -221,3 +221,7 @@ ESA was tested by simulating an explicit knowledge base using document subsets.
 | 1000 | No | 42 | 0.2809 | 0.3937 | 0.2850 | 0.3140 | 0.4473 | 0.3621 | 0.7267 | 1.92 |
 | **1000** | **Yes** | **42** | **0.2818** | **0.3950** | **0.2859** | **0.3146** | **0.4491** | **0.3623** | **0.7320** | **7.42** |
 
+#### ESA Observations & Comparison
+* **Precision Improvement:** At $k=1000$, ESA achieves a Precision@10 of 0.2818, surpassing the VSM baseline (0.2769).
+* **Conclusion:** *"An algorithm Explicit Semantic Analysis (ESA) is better than the basic Vector Space Model (VSM) with respect to the evaluation measure Precision@10 in the task of ad hoc document retrieval on the specific domain of Cranfield aerodynamics under the assumption that grounding queries in an explicit concept space provides better term weighting for relevant top-tier results."*
+

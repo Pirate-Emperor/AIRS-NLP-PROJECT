@@ -165,3 +165,6 @@ The initial baseline system was evaluated across all queries using exact-match T
 | **nDCG** | 0.4555 | -- |
 | **MRR** | 0.7288 | **0.7327** |
 
+### 6.2 Proposed Approach: Latent Semantic Analysis (LSA)
+To find the optimal latent dimensionality, a comprehensive batch sweep was executed from 10 to 1,000 SVD components to observe how dimensionality impacts retrieval.
+

@@ -277,3 +277,20 @@ class Evaluation():
 		arg4 : int
 			The k value
 
+		Returns
+		-------
+		float
+			MRR value
+		"""
+
+		meanReciprocalRank = -1
+
+		qrels_dict = self._get_qrels_dict(qrels)
+		total_rr = 0.0
+		valid_queries = 0
+		for i, qid in enumerate(query_ids):
+			true_docs = qrels_dict.get(str(qid), set())
+			if len(true_docs) > 0:
+				total_rr += self.queryReciprocalRank(doc_IDs_ordered[i], qid, true_docs, k)
+				valid_queries += 1
+

@@ -294,3 +294,45 @@ class Evaluation():
 				total_rr += self.queryReciprocalRank(doc_IDs_ordered[i], qid, true_docs, k)
 				valid_queries += 1
 
+		meanReciprocalRank = float(total_rr) / valid_queries if valid_queries > 0 else 0.0
+		
+		# (Since main.py is not allowed to modify and the given main.py is faulty) 
+		# So, printing missing assignment metrics exactly once when k=10
+		if k == 10 and not self._printed_globals:
+			self._printed_globals = True
+			
+			p10 = self.meanPrecision(doc_IDs_ordered, query_ids, qrels, 10)
+			r10 = self.meanRecall(doc_IDs_ordered, query_ids, qrels, 10)
+			f10 = self.meanFscore(doc_IDs_ordered, query_ids, qrels, 10)
+			ap10 = self.meanAveragePrecision(doc_IDs_ordered, query_ids, qrels, 10)
+			ndcg10 = self.meanNDCG(doc_IDs_ordered, query_ids, qrels, 10)
+			mrr10 = meanReciprocalRank
+
+			# Compute global metrics (k = infinity)
+			inf_k = 999999
+			global_map = self.meanAveragePrecision(doc_IDs_ordered, query_ids, qrels, inf_k)
+			
+			# Compute global MRR manually here to avoid recursion loop
+			total_global_rr = 0.0
+			for i, qid in enumerate(query_ids):
+				true_docs = qrels_dict.get(str(qid), set())
+				if len(true_docs) > 0:
+					total_global_rr += self.queryReciprocalRank(doc_IDs_ordered[i], qid, true_docs, inf_k)
+			global_mrr = float(total_global_rr) / valid_queries if valid_queries > 0 else 0.0
+
+			print("\n" + "="*70)
+			print("ASSIGNMENT REPORT METRICS (since main.py is not allowed to modify and main.py is faulty)")
+			print("="*70)
+			print(f"{'Metric':<30} | {'Value @ k=10':<15} | {'Global Value':<15}")
+			print("-" * 70)
+			print(f"{'Precision':<30} | {p10:<15.4f} | {'-':<15}")
+			print(f"{'Recall':<30} | {r10:<15.4f} | {'-':<15}")
+			print(f"{'F0.5-score':<30} | {f10:<15.4f} | {'-':<15}")
+			print(f"{'Mean Average Precision (MAP)':<30} | {ap10:<15.4f} | {global_map:<15.4f}")
+			print(f"{'nDCG':<30} | {ndcg10:<15.4f} | {'-':<15}")
+			print(f"{'Reciprocal Rank (MRR)':<30} | {mrr10:<15.4f} | {global_mrr:<15.4f}")
+			print("="*70 + "\n")
+			
+		return meanReciprocalRank
+
+

@@ -206,3 +206,18 @@ Based on the batch evaluation results, the LSA approach yields a clear inverted-
 **Formal Conclusion Statement:**
 > *"An algorithm Latent Semantic Analysis (LSA) is better than the basic Vector Space Model (VSM) with respect to the evaluation measure Recall, Global MAP and nDCG@10 in the task of ad hoc document retrieval on the specific domain of Cranfield aerodynamics under the assumption that compressing the term-document matrix via Singular Value Decomposition effectively captures higher-order term co-occurrence and synonymy."*
 
+
+### 6.3 Approach 2: Explicit Semantic Analysis (ESA)
+ESA was tested by simulating an explicit knowledge base using document subsets.
+
+| n_cnpt | Spell | Seed | P@10 | R@10 | F@10 | MAP@10 | nDCG@10 | Glbl_MAP | Glbl_MRR | Time(s) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 100 | No | 42 | 0.2053 | 0.2940 | 0.2094 | 0.1963 | 0.3103 | 0.2455 | 0.5056 | 3.91 |
+| 100 | Yes | 42 | 0.2022 | 0.2883 | 0.2061 | 0.1929 | 0.3052 | 0.2423 | 0.4986 | 7.26 |
+| 300 | No | 42 | 0.2493 | 0.3584 | 0.2543 | 0.2735 | 0.4028 | 0.3236 | 0.6714 | 1.57 |
+| 300 | Yes | 42 | 0.2507 | 0.3621 | 0.2558 | 0.2726 | 0.4034 | 0.3224 | 0.6690 | 7.28 |
+| 500 | No | 42 | 0.2689 | 0.3823 | 0.2736 | 0.2952 | 0.4289 | 0.3450 | 0.6944 | 1.58 |
+| 500 | Yes | 42 | 0.2671 | 0.3820 | 0.2720 | 0.2945 | 0.4287 | 0.3448 | 0.6964 | 7.34 |
+| 1000 | No | 42 | 0.2809 | 0.3937 | 0.2850 | 0.3140 | 0.4473 | 0.3621 | 0.7267 | 1.92 |
+| **1000** | **Yes** | **42** | **0.2818** | **0.3950** | **0.2859** | **0.3146** | **0.4491** | **0.3623** | **0.7320** | **7.42** |
+

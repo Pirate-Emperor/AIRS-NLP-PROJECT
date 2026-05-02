@@ -199,3 +199,10 @@ To find the optimal latent dimensionality, a comprehensive batch sweep was execu
 #### Comparative Observations
 Based on the batch evaluation results, the LSA approach yields a clear inverted-U performance curve, successfully validating the methodology against the VSM baseline:
 
+* **Underfitting ($k < 100$):** At 10 to 50 dimensions, the metrics plummet below the VSM baseline. Compressing 1,400 scientific documents into too few abstract concepts destroys critical variance, discarding necessary technical vocabulary.
+* **The "Sweet Spot" ($k = 310$ to $350$):** The system hits absolute peak performance between 310 and 350 components. At $k=350$, **Global MAP peaks at 0.3852** (an improvement over the 0.3675 baseline), **Recall@10 improves to 0.4242** (up from 0.3933), and **nDCG@10 peaks at 0.4772** (up from 0.4555). By correctly sizing the dense latent space, the model groups synonymous aerodynamic terms together, discovering relevant documents the exact-match baseline completely missed.
+* **Overfitting & Noise Reintroduction ($k > 500$):** As the dimensionality pushes toward 1,000, performance steadily drops back down toward the baseline. By retaining too many singular values, LSA stops grouping synonymous concepts and begins memorizing the original matrix's sparse "noise," re-introducing the exact-match problem.
+
+**Formal Conclusion Statement:**
+> *"An algorithm Latent Semantic Analysis (LSA) is better than the basic Vector Space Model (VSM) with respect to the evaluation measure Recall, Global MAP and nDCG@10 in the task of ad hoc document retrieval on the specific domain of Cranfield aerodynamics under the assumption that compressing the term-document matrix via Singular Value Decomposition effectively captures higher-order term co-occurrence and synonymy."*
+

@@ -196,3 +196,6 @@ To find the optimal latent dimensionality, a comprehensive batch sweep was execu
 | 750    | 0.2858 | 0.4072 | 0.2906 | 0.3342 | 0.4660  | 0.3779   | 0.7273   | 3.11    |
 | 1000   | 0.2844 | 0.4037 | 0.2893 | 0.3307 | 0.4629  | 0.3730   | 0.7295   | 3.20    |
 
+#### Comparative Observations
+Based on the batch evaluation results, the LSA approach yields a clear inverted-U performance curve, successfully validating the methodology against the VSM baseline:
+

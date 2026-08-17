@@ -1,4 +1,4 @@
-# Advanced Information Retrieval System: Implementation & Evaluation
+# AIRS - Advanced Information Retrieval System: Implementation & Evaluation
 
 ## 1. Introduction to the Problem Setting
 
